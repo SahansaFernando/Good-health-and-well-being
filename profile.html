@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profilecss.css">
+</head>
+<body>
+    <!--header-->
+    <header>
+        <div class="wrapper header-content">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Good Health and Well-being Logo">
+                <div class="logo-text">Good Health and Well-being</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html" >Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="Table.html">Table</a></li>
+                    <li><a href="profile.html"class="active">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="profile-container">
+        <!-- Profile Sidebar -->
+        <div class="profile-sidebar">
+            <div class="profile-image">
+                <img src="images/profile.png" alt="Ovini Perera">
+            </div>
+            <h1 class="profile-name">Ovini Perera</h1>
+            <p class="profile-quote">"The best way to predict the future is to invent it."</p>
+            
+            <div class="profile-details">
+                <p><strong>Age:</strong> 25</p>
+                <p><strong>Work:</strong> Health and Wellbeing Advocate</p>
+                <p><strong>Location:</strong> Colombo</p>
+            </div>
+            
+            <div class="social-links">
+                <h3>Follow on</h3>
+                <a href="https://www.instagram.com/" class="social-link" target="_blank">
+                    <div class="social-icon">
+                        <img src="images/instagram.png" alt="Instagram">
+                    </div>
+                    <span>ovini.communityhealth</span>
+                </a>
+                <a href="https://www.facebook.com/" class="social-link" target="_blank">
+                    <div class="social-icon">
+                        <img src="images/facebook.png" alt="Facebook">
+                    </div>
+                    <span>ovini.communityhealth</span>
+                </a>
+                <a href="https://www.linkedin.com/login" class="social-link" target="_blank">
+                    <div class="social-icon">
+                        <img src="images/linkedin.png" alt="LinkedIn">
+                    </div>
+                    <span>ovini.healthadvocate</span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- About Section -->
+            <div class="card about-section">
+                <h2>About me</h2>
+                <p>Passionate about promoting healthy lifestyles and supporting mental well-being. I believe small daily habits create long-term positive change. With a background in community volunteering and a strong interest in health advocacy, I aim to help others achieve balance and vitality in their lives.</p>
+            </div>
+            
+            <!-- Goals and Experiences -->
+            <div class="goals-experiences">
+                <div class="card goals-card">
+                    <h2>Goals</h2>
+                    <ul class="goals-list">
+                        <li>Raise mental health awareness.</li>
+                        <li>Host campus fitness events.</li>
+                        <li>Share simple nutrition guides.</li>
+                        <li>Boost health event participation to 80%</li>
+                        <li>Collaborate with 3+ wellness groups</li>
+                    </ul>
+                </div>
+                
+                <div class="card experiences-card">
+                    <h2>Experiences</h2>
+                    <ul class="experiences-list">
+                        <li>Ran mental health workshops</li>
+                        <li>Led weekly fitness classes.</li>
+                        <li>Helped organize a health camp.</li>
+                        <li>Supported nutrition webinars.</li>
+                        <li>Worked with Red Cross on health drives.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- UN Goals -->
+            <div class="card un-goals">
+                <h2>UN Goals I Support</h2>
+                <div class="un-goals-icons">
+                    <div class="un-goal-icon">
+                        <a href="https://sdgs.un.org/goals/goal16" target="_blank">
+                        <img src="images/UN16.png" alt="UN Goal 16">
+                        </a>
+                    </div>
+                    <div class="un-goal-icon">
+                        <a href="https://sdgs.un.org/goals/goal6" target="_blank">
+                        <img src="images/UN6.jpg" alt="UN Goal 6">
+                        </a>
+                    </div>
+                    <div class="un-goal-icon">
+                        <a href="https://sdgs.un.org/goals/goal15" target="_blank">
+                        <img src="images/UN15.jpg" alt="UN Goal 15">
+                        </a>
+                    </div>
+                    <div class="un-goal-icon">
+                        <a href="https://sdgs.un.org/goals/goal2" target="_blank">
+                        <img src="images/UN2.jpg" alt="UN Goal 2">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Volunteering Availability -->
+            <div class="card volunteering">
+                <h2>Volunteering Availability</h2>
+                <div class="calendar-container">
+                    <input type="date" class="date-picker" id="volunteer-date">
+                </div>
+                
+                <table class="availability-table">
+                    <thead>
+                        <tr>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time">9AM - 12PM</td>
+                            <td class="not-available"><u>Not Available</u></td>
+                            <td class="time">9AM - 12PM</td>
+                            <td class="not-available"><u>Not Available</u></td>
+                            <td class="time">9AM - 3PM</td>
+                        </tr>
+                        <tr>
+                            <td class="time">2PM - 5PM</td>
+                            <td class="time">3PM - 6PM</td>
+                            <td class="not-available"><u>Not Available</u></td>
+                            <td class="time">1PM - 4PM</td>
+                            <td class="not-available"><u>Not Available</u></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Skills Section -->
+            <div class="skills-container">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <div class="skill">
+                        <div class="skill-circle">
+                            <svg viewBox="0 0 36 36">
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#eee"
+                                    stroke-width="3" />
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#ff7675"
+                                    stroke-width="3"
+                                    stroke-dasharray="84, 100" />
+                            </svg>
+                            <div class="percentage">84%</div>
+                        </div>
+                        <div class="skill-title">Health Education</div>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill-circle">
+                            <svg viewBox="0 0 36 36">
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#eee"
+                                    stroke-width="3" />
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#ff7675"
+                                    stroke-width="3"
+                                    stroke-dasharray="42, 100" />
+                            </svg>
+                            <div class="percentage">42%</div>
+                        </div>
+                        <div class="skill-title">Public Speaking & Presentation</div>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill-circle">
+                            <svg viewBox="0 0 36 36">
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#eee"
+                                    stroke-width="3" />
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#ff7675"
+                                    stroke-width="3"
+                                    stroke-dasharray="63, 100" />
+                            </svg>
+                            <div class="percentage">63%</div>
+                        </div>
+                        <div class="skill-title">Team work</div>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill-circle">
+                            <svg viewBox="0 0 36 36">
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#eee"
+                                    stroke-width="3" />
+                                <path d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"
+                                    fill="none"
+                                    stroke="#ff7675"
+                                    stroke-width="3"
+                                    stroke-dasharray="74, 100" />
+                            </svg>
+                            <div class="percentage">74%</div>
+                        </div>
+                        <div class="skill-title">First Aid & Basic Medical Awareness</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="card contact-form">
+                <h2>Contact me</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!--footer-->
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class="footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:info@goodhealth.org">info@goodhealth.org</a></p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Volunteer Programs</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        /*Dropdown Styling*/
+        .dropdown-content{
+            max-width: 300px;
+            margin: 0 auto 20px;
+        }
+        select{
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: white;
+            font-size: 16px;
+            color: #333;
+            cursor: pointer;
+        }
+        select:hover{
+            border-color: #337835;
+            box-shadow: 0 0 5px rgba( 51, 120, 53, 0.3);
+        }
+
+        /*Volunteer Program Section*/
+        .programs{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+            justify-content: center;
+        }
+        
+        /*Styling for individual volunteer program cards*/
+        .program-card{
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 280px;
+            display: inline-block;
+            text-align: center;
+        }
+        .program-card:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        /*Images inside the program card*/
+        img{
+            width: 100%;
+            border-radius: 10px;
+        }
+        /*Apply button styling*/
+        .apply-btn{
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+        .apply-btn:hover{
+            background-color: #3d8b40;
+        }
+        /*Volunteer review section*/
+        .reviews {
+            margin-top: 30px;
+            text-align: center;
+            padding: 20px;
+        }
+        .review-card {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px auto;
+            width: 60%;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+        .review-card:hover{
+            transform: translateY(-3px);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        }
+        /*feedback form*/
+        .feedback{
+            text-align: center;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 80%;
+            margin: 20px auto;
+        }
+        .feedback:hover{
+            box-shadow: 0 5px 15px rgba( 0, 0, 0, 0.15);
+        }
+        .feedback h3{
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        /*Emoji rating button*/
+        .emoji-rating {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .emoji-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid #ddd;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .emoji-btn:hover {
+            background-color: #f8f9fa;
+            border-color: #ccc;
+        }
+        .emoji-btn i {
+            font-size: 20px;
+            color: #666;
+        }
+        /*Different emoji icons*/
+        .icon-smile:before { content: "😊"; }
+        .icon-neutral:before { content: "😐"; }
+        .icon-sad:before { content: "😔"; }
+        .icon-angry:before { content: "😠"; }
+        .form-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+            justify-content: center;
+        }
+        /*Submit and cancel buttons*/
+        .cancel-btn {
+            background-color: #95a5a6;
+        }
+        .cancel-btn:hover {
+            background-color: #7f8c8d;
+        }
+        /*Feedback text area*/
+        .review-textarea{
+            width: 100%;
+            max-width: 600px;
+            height: 100px;
+            margin: 0 auto 20px auto;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            display: block;
+        }
+        /*General button styling*/
+        .btn{
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <!--header and navigation part-->
+    <header>
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                     Well-being</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="volunteer.html" class="active">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href=" profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                    </ul>
+                </nav>
+                </div>
+    </header>
+    <!--Volunteer Programs-->
+    <div class="wrapper">
+        <h1> Programs for Good Health and Well-being</h1>
+        <p><b>Join the programs that promotes mental and physical health in communities worldwide.</b></p>
+    </div>
+    <!--Filter dropdown for sorting programs-->
+        <div class="dropdown-content">
+        <select id="filter">
+            <option>Most Popular</option>
+            <option>Recently Added</option>
+            <option>Low Cost</option>
+        </select>
+        </div>
+    
+    <!-- Volunteer Program Section-->
+    <section class="programs">
+        <div class="program-card">
+            <img src="Images/Mental_health.png" alt="Community Health">
+            <h3>Mental Health Awareness Program</h3>
+            <p>Support with mental health workshops and concelling.</p>
+            <p><strong>Duration:</strong>2 weeks</p>
+            <p><strong>Fee:</strong> £350</p>
+            <button class="apply-btn"> Apply</button>
+        </div>
+
+        <div class="program-card">
+            <img src="Images/Nutrition.png" alt="Nutrition">
+            <h3>Nutrition and Wellness Awareness</h3>
+            <p>Assist the community about nutrition and wellness awareness.</p>
+            <p><strong>Duration:</strong>2 weeks</p>
+            <p><strong>Fee:</strong> £300</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+        
+        <div class="program-card">
+            <img src="Images/Fitness.png" alt="Fitness">
+            <h3>Fitness and Physical Health Program</h3>
+            <p>Encourage people for an active lifestyle through workouts.</p>
+            <p><strong>Duration:</strong>3 weeks</p>
+            <p><strong>Fee:</strong> £400</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+
+        <div class="program-card">
+            <img src="Images/Community.jpeg" alt="Community Healthcare">
+            <h3>Community Healthcare Assistance</h3>
+            <p>Provide medical support and health education for the society.</p>
+            <p><strong>Duration:</strong>3 weeks</p>
+            <p><strong>Fee</strong> £350</p>
+            <button class="apply-btn">Apply</button>
+        </div>
+    </section>
+
+    <!--Review Section-->
+    <section class="reviews">
+        <h2>Volunteer Reviews:</h2>
+
+        <div class="review-card">
+            <h4>10/10 Amazing Experience</h4>
+            <p>Helping the community has been a good experience in my life.</p>
+            <p><strong>Sajani Gamage.,July 2025</strong></p>
+        </div>
+        <div class="review-card">
+            <h4>8/10 Highly Recommend</h4>
+            <p>Great opportunity to work in the Fitness Program.</p>
+            <p><strong>Kasun Perera.,May 2025</strong></p>
+        </div>
+    </section>
+    
+    <!--Feedback Form-->
+    <section class="feedback">
+        <h3>Share Your Volunteer Experience</h3>
+        <div class="emoji-rating">
+            <button class="emoji-btn"><i class="icon-smile"></i></button>
+            <button class="emoji-btn"><i class="icon-neutral"></i></button>
+            <button class="emoji-btn"><i class="icon-sad"></i></button>
+            <button class="emoji-btn"><i class="icon-angry"></i></button>
+        </div>
+        <textarea class="review-textarea" placeholder="Write your feedback about our programs here..." rows="5"></textarea>
+        <div class="form-action">
+            <button type="submit" class="btn">Submit Feedback</button>
+            <button type="button" class="btn cancel-btn">Cancel</button>
+        </div>
+    </section>
+
+    <!--footer-->
+<footer>
+    <div class="wrapper footer-content">
+        <h3>About Us</h3>
+        <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+        <div class = "footer-section">
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="table.html">Programs</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="team.html">Team</a></li>
+            </ul>
+        </div>
+        <div class ="footer-section">
+            <h3>Contact</h3>
+            <p>Email: info.goodhealth@gmail.com</p>
+            <p>Phone: +94 723225774 </p>
+        </div>
+        <div class="footer-section">
+            <h3>Page editors</h3>
+            <ul>
+                <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                <li><a href="pageEditor_ST4.html">Student 4</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class ="wrapper footer-bottom">
+        <p>&copy; 2025 Group 9 Subgroup 7</p>
+        <p>Web Design & Development Coursework</p>
+    </div>
+</footer>
+</body>
+</html>

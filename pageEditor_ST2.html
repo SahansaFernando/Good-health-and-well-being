@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor - Good Health and Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align:left;
+    margin: auto;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+}
+section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+}
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #95bd91ef;
+    color: white;
+    margin-top: 8px;
+}
+
+.top {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+}
+        
+.top a {
+    padding: 10px 20px; /* Adds padding for button-like feel */
+    background-color: #46b782; /* Button color */
+    color: rgb(255, 255, 255); /* Text color */
+    text-decoration: none; /* Removes underline */
+    border-radius: 20px; /* Rounds the corners */
+    font-size: 12px; /* Adjust font size */
+    font-weight: bold; /* Make the text stand out */
+}
+
+.top a:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+
+img{
+    width: 90%;
+}
+.point{
+    text-align:left;
+    margin: auto;
+    list-style-position: inside; /* Moves bullets inside the container */
+    padding: 0;                  
+}
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+            <div class="wrapper header-content">
+                <div class = "logo">
+                    <img src = "logo.jpg" alt="Good Health and Well-being Logo">
+                    <div class = "logo-text">Good Health and
+                         Well-being</div>
+                    </div>
+                    <nav>
+                        <ul>
+                            <li><a href="home.html" class="active">Home</a></li>
+                            <li><a href="volunteer.html">Volunteer</a></li>
+                            <li><a href="table.html">Table</a></li>
+                            <li><a href=" profile.html">Profile</a></li>
+                            <li><a href="feedback.html">Feedback</a></li>
+                            <li><a href="sitemap.html">Sitemap</a></li>
+                            <li><a href="team.html">Team</a></li>
+                            </ul>
+                            </nav>
+                            </div>
+        </header>
+        <section class="stud">
+            <h2>Alisha Silva , Student Number 2</h2>
+
+        </section>
+
+        <div class="container wrapper">
+            <main>
+                <section>
+                    <h2 id="home">Home Page</h2>
+                    <h3>Technical Description</h3>
+                    <p>The home.html file is the homepage of a website dedicated to promoting Good Health and Well-being.
+                         It is structured using HTML5 and styled with CSS to create a responsive and visually appealing layout.
+                          The page is divided into three main sections: the header, main content, and footer. 
+                          The header contains a navigation bar with links to other pages, while the main content features a hero section with a background image and overlay,
+                           followed by a mission statement and a grid of content tiles. Each tile links to a dedicated page covering topics such as mental health, physical health, nutrition, and community health. The footer includes quick links, contact information, and copyright details. The page is designed to be interactive, 
+                           with hover effects on the content tiles and buttons, and is optimized for modern web browsers.</p>
+
+                           <p>CSS techniques used:</p>
+                           <p>The page employs several advanced CSS techniques to enhance its design and functionality.
+                             The hero section uses a full-width background image with a semi-transparent overlay created using the ::before pseudo-element. 
+                             The content tiles are arranged in a responsive grid layout using display: grid and grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)), ensuring the layout adapts to different screen sizes.
+                              Hover effects, such as transform: translateY(-10px) and box-shadow, are applied to the tiles and images to improve interactivity. 
+                              The object-fit: cover property ensures that images within the tiles are displayed without distortion, while transitions (transition: transform 0.3s ease) provide smooth animations. Custom variables (e.g., --primary-color) are used for consistent theming, and the page is styled to ensure readability and visual appeal across devices.</p>
+
+                              <h3>Accessibility</h3>
+                              <p>The design of the home.html file adopts accessibility principles to make it usable for everybody including disabled users. 
+                                The HTML elements (header), (main) and (section) and (footer) enhance both screen reader compatibility together with search 
+                                    engine optimization because of their semantic nature. The website implements descriptive text in all images which helps visually impaired users understand the content. 
+                                    The page uses a clear (ul) and (li) structure which highlights the active navigation element through employing the .active class. The page follows high-contrast color schemes together with readable fonts to increase text clarity and
+                                         implements interactive elements which can be activated by keyboard navigation. 
+                                         The assortment of inclusive features on this page makes it user friendly for audiences with different backgrounds.</p>
+
+                                         <h3>Link to the validation page</h3>
+                                         <p><a href="validation_ST2.html#homeval">View Home page validation results</a></p>
+
+                                         <h3>Link to the page</h3>
+                                         <p><a href="home.html">View Home page</a></p>
+                                         </section>
+
+
+                                         <section>
+                                            <h2 id="tablePage">Table Page</h2>
+                                            <h3>Technical Description</h3>
+                                            <p>The table.html document serves as a webpage that shows the Health and Well-being Programs which the organization provides.
+                                                 The page utilizes HTML5 for its structure while CSS provides styling to create a neat and properly organized design. 
+                                                 The webpage consists of three major sections: an immediate header followed by the main content table which list programs and ends with a footer which displays critical links as well as contact information and author information.
+                                                  The main display of the page features the table as its center point where different programs present information about name, location, duration, pricing and availability. 
+                                                  This design features adaptive elements because the page automatically adjusts according to screen size and implements hover functions together with tooltips to boost user engagement.</p>
+
+                                                  <p>The page uses CSS techniques such as:</p>
+                                                  <p>The page utilizes several CSS techniques to enhance its design and functionality.
+                                                     The table is styled with a responsive layout using border-collapse: collapse and box-shadow to create a clean, modern look.
+                                                      Alternating row colors are achieved using :nth-child(even) and :nth-child(odd) for better readability. 
+                                                      Hover effects (:hover) are applied to table rows to highlight them when users interact with the table. 
+                                                      Tooltips are implemented using the ::before pseudo-element and visibility properties to provide additional information when users hover over specific elements. 
+                                                      The table headers include icons and tooltips for better visual appeal and user guidance.
+                                                       Custom variables (e.g., --primary-color, --success-color) are used for consistent theming, and the page is designed to ensure a seamless user experience across devices.</p>
+
+                                                       <h3>Accessibility</h3>
+                                                       <p>The table.html file has accessibility in mind as part of its design philosophy to maintain usage for every visitor even when dealing with physical disabilities.
+                                                         Screen reader compatibility and SEO performance increase through the implementation of semantic HTML tags that include (header), (main) and (footer). The table contains descriptive header elements (th) and provides tooltip assistance to help users understand the content.
+                                                             Visual-impaired users can access all images since they receive proper alt text. 
+                                                             The website navigation contains structured (ul) and (li) elements that display active pages with the .
+                                                                active class to improve user orientation. All design elements use high-contrast color schemes and clear readable text so the content remains easy to read along with keyboard-accessible and tooltip triggered hover effects.
+                                                                 Several features configured across the page enable an inclusive experience for everyone within the target audience.
+
+                                                       </p>
+
+                                                       <h3>Link to the validation page</h3>
+                                                       <p><a href="validation_ST2.html#tableVal">View Table page validation results</a></p>
+
+                                                       <h3>Link to the page</h3>
+                                                       <p><a href="table.html">View the Table page</a></p>
+
+
+
+
+
+
+
+                                         </section>
+
+                                         <section>
+                                            <h2 id="content">Content Page</h2>
+                                            <h3>Technical Description</h3>
+                                            <p>The content_ST2.html file is a webpage dedicated to Physical Health, part of a larger website focused on promoting good health and well-being.
+                                                 The page is structured using HTML5 and styled with CSS to provide a clean, organized, and user-friendly layout.
+                                                  It includes a header with a navigation bar, a main content section divided into multiple subsections (Introduction, Importance, Exercise, Nutrition, Sleep, and Preventive Care), and a footer with quick links, contact information, and page editor details.
+                                                   The page uses a combination of text, images, and interactive elements to educate users about physical health and its importance. 
+                                                   The content is presented in a structured manner, making it easy for users to navigate and find relevant information.</p>
+
+                                                   <p>CSS techniques used:</p>
+                                                   <p>The page employs several CSS techniques to enhance its design and functionality.
+                                                     A responsive grid layout (display: grid) is used for the exercise cards, ensuring they adapt to different screen sizes.
+                                                      The exercise cards feature hover effects (transform: translateY(-5px)) and a consistent design with rounded corners (border-radius: 8px) and padding for better visual appeal.
+                                                       Custom icons (e.g., 🏃‍♂️, 🏋️‍♀️) are used to represent different types of exercises, and a custom list style (::before with content: "✓") is applied to the benefits list for a polished look.
+                                                        The page also uses custom variables (e.g., --primary-color) for consistent theming and ensures readability with proper spacing, font sizes, and colors. The image under the introduction section is styled with a fixed width and centered using margin: 10px auto.
+
+                                                   </p>
+
+                                                   <h3>Accessibility</h3>
+                                                   <p>Accessibility features of the content page include:</p>
+
+                                                   <p>The content_ST2.html page contains accessable features for all audience members including users with disabilities. 
+                                                    The content_ST2.html file contains semantic HTML tags including (header) and (main) and (section) and (footer) because they improve screen reader compatibility and boost SEO performance.
+                                                         The page's images possess descriptive alt features which offer definition to visitors who depend on assistive technology.
+                                                          A clear navigation bar displays its elements through (ul) and (li) tags while the active link gets marked with .
+                                                            active class to help users orient successfully. 
+                                                            The website achieves legibility of text through high-contrast color selection and appropriate font size choices and it implements interactive features that work through keyboard navigation.
+                                                             The page becomes suitable for multiple users because of these design characteristics that prioritize accessibility for everyone.
+
+                                                   </p>
+                                                   <h3>Link to the validation page</h3>
+                                                   <p><a href="validation_ST2.html#contentVal">view content page validation results</a></p>
+
+                                                   <h3>Link to the page</h3>
+                                                    <p><a href="content_ST2.html">View the content page</a></p>
+
+
+
+
+                                         </section>
+                                         <section>
+                                            <h2 id="global css">Global CSS</h2>
+                                            <h3>Technical Description</h3>
+                                            <p>The style.css file is a global stylesheet for the Good Health and Well-being website,
+                                                 providing consistent styling across all pages. It defines the visual design and layout 
+                                                 for elements such as headers, navigation bars, content sections, footers, buttons, cards,
+                                                  forms, and tables. The stylesheet uses CSS variables (e.g., --primary-color, --secondary-color) 
+                                                  to maintain a consistent color scheme throughout the website. It also includes responsive design features,
+                                                   ensuring the website adapts to different screen sizes, including mobile devices. The file is organized into sections for base styles, 
+                                                   typography, header, navigation, main content, footer, buttons, cards, forms, tables, utilities, and accessibility, making it easy to maintain and update.</p>
+
+                                                   <p>CSS techniques used:</p>
+                                                   <p>The style.css file employs several advanced CSS techniques to enhance the website's design and functionality. 
+                                                    It uses CSS Grid and Flexbox for creating responsive layouts, such as the header, footer, and content sections.
+                                                     Hover effects (e.g., transform: translateY(-5px)) and transitions are applied to interactive elements like buttons and cards to improve user experience.
+                                                      The stylesheet also includes media queries to ensure the website is responsive, adjusting the layout for smaller screens. Custom icons, shadows (box-shadow),
+                                                       and rounded corners (border-radius) are used to create a modern and visually appealing design. Additionally, the file uses CSS variables for consistent theming and pseudo-elements (e.g., ::before) for decorative effects.</p>
+
+                                                       <h3>Accessibility</h3>
+                                                       <p>Accessibility features of the content page include:</p>
+                                                       <p>The style.css file is designed with accessibility in mind to ensure the website is usable by all visitors,
+                                                         including those with disabilities. It includes a .sr-only class to hide elements visually while keeping them accessible 
+                                                         to screen readers. The color scheme uses high-contrast colors to ensure text is legible, and interactive elements like buttons a
+                                                         nd links have hover and focus states for better visibility. Semantic HTML tags are styled to improve screen reader compatibility, 
+                                                         and all images are required to have alt attributes for context. The responsive design ensures the website is accessible on various devices,
+                                                          and the use of ARIA labels and roles is encouraged for enhanced accessibility. These features collectively make the website inclusive and user-friendly for a diverse audience.
+
+                                                       </p>
+                                                    </section>
+
+
+
+
+
+                                         <section>
+                                            <h2 id="challenge">Challenges and lessons learned</h2>
+                                            <p>During the implementation of these pages several
+                                                challenges were encountered:
+                                            </p>
+                                            <p>The website development process demanded several obstacles that required me to execute CSS Grid properly along with Flexbox and media queries to achieve responsive design across different devices. 
+                                                The implementation of browser-compatibility features presented challenges because I needed to prepare fallback solutions for Internet Explorer users.
+                                                 Making everything accessible demanded multiple steps for testing proper contrast ratios as well as implementing screen reader compatibility and keyboard navigation.
+                                                  The process of optimizing high-quality images while maintaining fast speed proved difficult to execute while also fighting with CSS specificity conflicts between component and general styles.
+                                                   Several instances of implementing smooth transitions and hovers created performance damages that affected devices with basic specifications. The development process taught me that starting design work from mobile devices brings better results alongside performing early accessibility testing while testing across multiple browser platforms.
+                                                    I learned both image compression techniques for performance enhancement as well as CSS minification practices and modular CSS structures and browser developer tools for debugging purposes.
+                                                     The main learning points from this experience which will benefit my future work include finding equilibrium between visual appeal and operational needs as well as seeking peer reviews for project evaluation.
+
+                        
+                                         </section>
+                                         <section>
+                                            <h2 id ="compliance">Compliance</h2>
+                                            <p>The Good Health and Well-being website implements the necessary standards and guidelines to offer users a secure accessible experience with ease of use.
+                                                 Responsive design elements rely on Flexbox together with Grid through CSS3 and HTML5 standards to implement semantic elements. 
+                                                 The website meets all WCAG 2.1 criteria through features like keyboard access and image alt information along with screen reader-friendly ARIA tags and contrast-enhanced colors.
+                                                  The system employs various optimization techniques which include picture compression alongside CSS simplification in addition to lazy loading methods to guarantee rapid loading behavior.
+                                                   Users benefit from the dual security protection provided by HTTPS encryption together with form validation and accurate health content and intuitive navigation features improve the usability of the website.
+                                                    User compliance with legal regulations is verified by a copyright notice along with privacy policy and the terms of use. Audits that happen regularly will keep the organization compliant with evolving standards.
+
+                                            </p>
+
+                                         </section>
+                                         <section>
+                                            <h2 id="ref">Referances</h2>
+                                            
+                                            <ul class ="ref">
+                                                <li>istockphoto (2025) <i>i stock</i> Available at: <a href="https://www.istockphoto.com/" target="_blank">https://www.istockphoto.com/</a> (Last accessed: 8 march 2025).</li>
+                                                <li>W3C (2025) <i>Web Content Accessibility Guidelines (WCAG) 2.1.</i> Available at: <a href="https://www.w3.org/TR/WCAG21/">https://www.w3.org/TR/WCAG21/</a> (Last accessed: 12 Feb 2025).</li>
+                                                <li>United Nations (2025) <i>Sustainable Development Goals.</i> Available at: <a href="https://sdgs.un.org/goals">https://sdgs.un.org/goals</a> (Last accessed: 5 Feb 2025).</li>
+                                                <li>W3C (2025) <i>Web Content Accessibility Guidelines (WCAG) 2.1.</i> Available at: <a href="https://www.w3.org/TR/WCAG21/">https://www.w3.org/TR/WCAG21/</a> (Last accessed: 12 Feb 2025).</li>
+
+
+
+
+
+                                            </ul>
+                                         </section>
+
+                                         <a href="#" class="go-to-top">↑</a>
+
+
+
+                                    
+
+            </main>
+            <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+            <ul class="point">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul class="point"> 
+                        <li><a href="pageEditor_ST1.html#splash">Splash page</a></li>
+                        <li><a href="pageEditor_ST1.html#volunteer">Volunteer page</a></li>
+                        <li><a href="pageEditor_ST1.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul class="point">
+                        <li><a href="#home">Home page </a></li>
+                        <li><a href="#tablePage">Table page</a></li>
+                        <li><a href="#content">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST3.html#feedback">Feedback page</a> </li>
+                        <li><a href="pageEditor_ST3.html#team">Team page</a></li>
+                        <li><a href="pageEditor_ST3.html#content3">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST4.html#profile">Profile page </a></li>
+                        <li><a href="pageEditor_ST4.html#sitemap">Sitemap page</a></li>
+                        <li><a href="pageEditor_ST4.html#content_4">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+                
+        </aside>
+        </div>
+
+        <footer>
+            <div class="wrapper footer-content">
+                <h3>About Us</h3>
+                <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+                <div class = "footer-section">
+                    <h3>Quick links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                    </ul>
+                </div>
+                <div class ="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info.goodhealth@gmail.com</p>
+                    <p>Phone: +94 723225774 </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Page editors</h3>
+                    <ul>
+                        <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                        <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                        <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                        <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class ="wrapper footer-bottom">
+                <p>&copy; 2025 Group 9 Subgroup 7</p>
+                <p>Web Design & Development Coursework</p>
+            </div>
+        </footer>
+        
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student - provide your student name</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pageEditor_validator.css"> <!-- External CSS link -->
+</head>
+<body>  
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+    <header id="top">
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                    Well-being</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href=" profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                    </ul>
+                </nav>
+            </div>
+    </header>
+
+    <section class="stud">
+        <h2>Senesa Jayasundara, Student Number-01</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+            <section>
+                <h2 id="splash">Splash-Screen Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The splash-screen page serves as an introduction to our website's mission and team members. I have implemented this page using several key HTML and CSS techniques:</p>
+                        <ul class="point">
+                            <li><strong>Meta Refresh Tag:</strong>Used <code> meta http-equiv="refresh"</code> to automatically redirect users to homepage after 4 seconds, providing seamless transition.</li>
+                            <li><strong>Flexbox layout:</strong> Utilized CSS flexbox for centering content both horizontally and vertically.</li>
+                            <li><strong>Background-Image:</strong> Applied a full-screen background image scales appropriately across different screen sizes.</li>
+                            <li><strong>Semi-transparent Overlay:</strong> Created a semi-transparent container to improve text readability over the background image</li>
+                            <li><strong>CSS Animation:</strong> Implemented a custom heart-shaped loader animation using CSS <code>@keyframes</code><code>transform</code> properties to provide visual feedback during the redirect delay.</li>
+                        </ul> 
+                    
+                    <h3>Accessibility</h3>
+                        <p>To ensure the splash page is accessible to all users, I implemented the following features:</p>
+                        <ul class="point">
+                            <li>Proper semantic HTML structure with appropriate heading levels</li>
+                            <li>Sufficient color contrast between text and background (white text on semi-transparent dark background)</li>
+                            <li>Alternative navigation option with a "Home" button for users who prefer not wait for the automatic redirect</li>
+                            <li>Responsive desing that works on various screen sizes and devices.</li>
+                            <li>Clear, readable font sizes with appropriate line spacing.</li>
+                        </ul>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#splashVal">View Splash-Screen validation page</a></p>
+
+                    <h3>Link to the page</h3>
+                        <p><a href="SplashScreen.html">View the splash-screen</a></p>
+            </section>
+
+            <section>
+                <h2 id="volunteer">Volunteer Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The Volunteer page shows various health and well-being programs available for volunteers. Key HTML and CSS techniques used include:</p>
+                        <ul class="point">
+                            <li><strong>CSS Grid and Flexbox:</strong> Used to create a responsive card layout that adapts to different screen sizes.</li>
+                            <li><strong>Card Design Pattern:</strong> Implemented program cards with consistent styling using box-shadow,border-radius, and padding for a clean, modern look.</li>
+                            <li><strong>Custom Form Elements:</strong> Created a styled dropdown menu for filtering programs and a feedback form with emoji rating buttons.</li>
+                            <li><strong>CSS Pseudo-elements:</strong> Used <code>:before</code> content for emoji icons in the feedback section.</li>
+                            <li><strong>Interactive Elements:</strong> Added hover effects on buttons and cards using properties for a more engaging user experience.</li>
+                        </ul> 
+
+                    <h3>Accessibility</h3>
+                        <p>Acccessibility features implemented in the volunteer page include:</p>
+                        <ul class="point">
+                            <li>Semantic HTML structure with appropriate section, header, and footer elements</li>
+                            <li>Descriptive alt text for all program images</li>
+                            <li>Properly labeled form controls with clear visual feedback</li>
+                            <li>Sufficient color contrast between text and backgrounds</li>
+                            <li>Responsive design that works on mobile devices and adapts to different screen sizes</li>
+                            <li>Logical tab order for keyboard navigation</li>
+                        </ul>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#volunteerVal">View the volunteer validation page</a></p> 
+                       
+                    <h3>Link to the page</h3>
+                        <p><a href="volunteer.html">View the volunteer page</a></p>
+            </section>
+
+            <section>
+                <h2 id="content">Content Page (Mental Health)</h2>
+                    <h3>Technical Description</h3>
+                    <p>The mental health content page provides information about mental health topics. Key HTML and CSS techniques used include:</p>
+                    <ul class="point">
+                        <li><strong>Page Navigation:</strong> Implemented an in-page navigation system with anchor links to help users quickly jump to specific sections.</li>
+                        <li><strong>Section Styling:</strong> Used class with consistent styling for each section, including border-radius,box-shadow, and padding.</li>
+                        <li><strong>Information Boxes:</strong> Created highlighted information boxes with border-left styling to emphasize important content.</li>
+                        <li><strong>Resource Lists:</strong> Styled resource lists with custom styling and proper spacing for improved readability.</li>
+                        <li><strong>"Go to Top" Button:</strong> Added a fixed-position button that allows users to quickly return to the top of the page using <code>position: fixed</code> and <code>z-index</code>.</li>
+                    </ul>
+
+                    <h3>Accessibility</h3>
+                        <p>The mental health content page contains these accessibility features:</p>
+                        <ul class="point">
+                            <li>Proper heading hierarchy (h1, h2, h3) to create a logical document outline</li>
+                            <li>ARIA label for the "Go to top" button (<code>aria-label="Go to top of page"</code>)</li>
+                            <li>Descriptive alt text for all images</li>
+                            <li>Semantic HTML5 elements like <code>section</code>, <code>nav</code>, and <code>main</code></li>
+                            <li>Clear visual structure with consistent spacing and typography</li>
+                            <li>Responsive design that adapts to different screen sizes and devices</li>
+                        </ul>
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST1.html#contentVal">View the content validation page</a></p> 
+                       
+                    <h3>Link to the page</h3>
+                        <p><a href="content_ST1.html">View the mental health content page.</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                <p>During the implementation of these pages, I encountered several challenges:</p>
+                    
+                <h3>Responsive Design Challenges</h3>
+                <p>Creating layouts that work well on both desktop and mobile devices was challenging, especially for the volunteer program cards. I resolved this by using flexbox with <code>flex-wrap: wrap</code> and setting appropriate widths and margins. This experience taught me the importance of testing designs across multiple screen sizes early in the development process.</p>
+                
+                <h3>CSS Animation Complexity</h3>
+                <p>Implementing the heart-shaped loader animation on the splash page required learning about complex CSS shapes and keyframe animations. I had to experiment with multiple approaches before finding a solution that worked consistently across browsers. This taught me to break down complex animations into smaller steps and test incrementally.</p>
+                
+                <h3>Accessibility Considerations</h3>
+                <p>Ensuring all pages were accessible required additional research and testing. I learned the importance of semantic HTML, proper color contrast, and keyboard navigation. Using tools like the WAVE accessibility evaluator helped identify issues I wouldn't have noticed otherwise.</p>
+                
+                <p>These challenges improved my skills in responsive design, CSS animations, and accessibility best practices. I now approach web development with a more comprehensive understanding of how to create websites that work well for all users.</p>
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>The pages I've created comply with Janet regulations for web page publication in the following ways:</p>
+                    
+                    <h3>Content Appropriateness</h3>
+                    <p>All content is educational and focused on health and well-being, with no inappropriate or offensive material. The information provided about mental health is factual and presented in a supportive manner.</p>
+                
+                    <h3>Accessibility Compliance</h3>
+                    <p>Pages are designed to be accessible to users with disabilities, following WCAG guidelines with proper semantic structure, color contrast, and alternative text for images.</p>
+                
+                    <h3>Privacy Considerations</h3>
+                    <p>The feedback form on the volunteer page does not collect personal information beyond what is necessary, and no tracking scripts are implemented that would violate privacy regulations.</p>
+                
+                    <h3>Copyright Compliance</h3>
+                    <p>All images used are either created specifically for this project or properly licensed for educational use, with appropriate attribution in the references section.</p>
+                
+                    <h3>Technical Standards</h3>
+                    <p>Pages are built using valid HTML5 and CSS3, as confirmed by W3C validation tools, ensuring compatibility with modern browsers and devices.</p>
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                    <ul class="ref">
+                        <li>W3Schools (2025) <i>CSS Flexbox.</i> Available at: <a href="https://www.w3schools.com/css/css3_flexbox.asp">https://www.w3schools.com/css/css3_flexbox.asp</a> (Last accessed: 3 March 2025).</li>
+                        <li>iStock (2025) <i>iStock.</i> Available at: <a href="#">https://www.istockphoto.com/</a> (Last accessed: 5 March 2025).</li>
+                        <li>Duckett, J., 2011. HTML and CSS: Design and Build Websites,<i>John Willey&Sons. Inc. Indianappolis.</i></li>
+                        <li>United Nations (2025) <i>Sustainable Development Goals.</i> Available at: <a href="https://sdgs.un.org/goals" target="_blank">https://sdgs.un.org/goals</a> (Last accessed: 9 March 2025).</li>
+                    </ul>
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+            <ul class="point">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul class="point"> 
+                        <li><a href="#splash" >Splash page</a></li>
+                        <li><a href="#volunteer">Volunteer page</a></li>
+                        <li><a href="#content">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST2.html#home">Home page </a></li>
+                        <li><a href="pageEditor_ST2.html#table">Table page</a></li>
+                        <li><a href="pageEditor_ST2.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST3.html#feedback">Feedback page</a> </li>
+                        <li><a href="pageEditor_ST3.html#team">Team page</a></li>
+                        <li><a href="pageEditor_ST3.html#content3">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST4.html#profile">Profile page </a></li>
+                        <li><a href="pageEditor_ST4.html#sitemap">Sitemap page</a></li>
+                        <li><a href="pageEditor_ST4.html#content_4">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class = "footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class ="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info.goodhealth@gmail.com</p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class ="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+</body>
+</html>

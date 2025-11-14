@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Mental Health-Good Health and Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /*Styling for navigation menu within the content*/
+        .content-nav{
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        /*Styling for navigation list inside content*/
+        .content-nav ul{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            list-style: none;
+            padding: 0;
+        }
+        /*Styling for links in the content navigation*/
+        .content-nav a{
+            display: block;
+            padding: 0.5rem 1rem;
+            background-color: #f5f5f5;
+            border-radius: 4px;
+            text-decoration: none;
+            color: var(--text-color);
+            transition: all 0.3s ease;
+        }
+        .content-nav a:hover{
+            background-color: var(--primary-color);
+            color: white;
+        }
+        /*Styling resource list items*/
+        .resources-list{
+            list-style-type: none;
+            padding: 0;
+        }
+        .resources-list li{
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        /*Styling links in the resources section*/
+        .resources-list a{
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+        .resources-list a:hover{
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <!--header and navigation part-->
+<header>
+    <div class="wrapper header-content">
+        <div class = "logo">
+            <img src = "logo.jpg" alt="Good Health and Well-being Logo">
+            <div class = "logo-text">Good Health and
+                 Well-being</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    </ul>
+                    </nav>
+                    </div>
+</header>
+<!--Main content section-->
+<main>
+    <div class="wrapper">
+        <h1>Mental Health</h1>
+        <p>Mental health is an essential component of overall well-being. This page provides information about mental health awareness, resources and support options.</p>
+
+        <!--NAvigation within the page for easy access-->
+        <div class="content">
+            <nav class="content-nav" aria-label="Page navigation">
+                <ul>
+                    <li><a href="#intro">Introduction</a></li>
+                    <li><a href="#important">Importance</a></li>
+                    <li><a href="#issues">Common Issues</a></li>
+                    <li><a href="#self-care">Self-Care</a></li>
+                    <li><a href="#help">Seeking Help</a></li>
+                    <li><a href="#resource">Resources</a></li>
+                </ul>
+            </nav>
+
+            <!--Introduction-->
+            <section id="Introduction" class="content-section">
+                <h2>Introduction to Mental Health</h2>
+                <p>Mental health includes our emotional, psychological, and social well-being. It affects how we think, feel, and act. It also helps determine how we handle stress, relate to others, and make choices.</p>
+                    <p>Mental health is important at every stage of life, from childhood and adolescence through adulthood. Many factors contribute to mental health problems, including:</p>
+                    <ul>
+                        <li>Biological factors, such as genes or brain chemistry</li>
+                        <li>Life experiences, such as trauma or abuse</li>
+                        <li>Family history of mental health problems</li>
+                    </ul>
+                    <img src="Images/MentalHealth_intro.png" alt="doctor gives the child a therapy session. ">
+            </section>
+            
+            <!--Importance of Mental Health-->
+            <section id="important" class="content-section">
+                <h2>The Importance of Mental Health</h2>
+                    <p>Good mental health is more than just the absence of mental health problems. It's about maintaining a positive state of well-being where you can:</p>
+                    <ul>
+                        <li>Realize your own abilities</li>
+                        <li>Cope with the normal stresses of life</li>
+                        <li>Work productively</li>
+                        <li>Contribute to your community</li>
+                    </ul>
+                    <p>Mental health is fundamental to our collective and individual ability as humans to think, emote, interact with each other, earn a living, and enjoy life.</p>
+                    <div class="info-box">
+                        <h3>Did You Know?</h3>
+                        <p>According to the World Health Organization, depression is one of the leading causes of disability worldwide and is a major contributor to the overall global burden of disease.</p>
+                    </div>
+                    <img src="Images/Meditation.png" alt="people are meditating to relax their mind">
+            </section>
+            
+            <!--Common Mental Health Issues-->
+            <section id="issues" class="content-section">
+                <h2>Common Mental Health Issues</h2>
+                    <p>Mental health conditions come in many forms. Some of the most common include:</p>
+                    <h3>Anxiety Disorders</h3>
+                    <p>Anxiety disorders involve more than temporary worry or fear. For a person with an anxiety disorder, the anxiety does not go away and can get worse over time.</p>
+                    <h3>Mood Disorders</h3>
+                    <p>These disorders, also called affective disorders, involve persistent feelings of sadness or periods of feeling overly happy, or fluctuations from extreme happiness to extreme sadness.</p>
+                    <h3>Post-Traumatic Stress Disorder (PTSD)</h3>
+                    <p>PTSD can develop after experiencing a traumatic event, such as war, assault, or disaster. People with PTSD may have disturbing thoughts and feelings related to their experiences that last long after the traumatic event has ended.</p>
+                    <img src="Images/Stress.png" alt="the girl is stressed about work">
+            </section>
+            
+            <!--Self Care Strategies-->
+            <section id="self-care" class="content-section">
+                <h2>Self-Care Strategies for Mental Health</h2>
+                    <p>Taking care of your mental health is just as important as taking care of your physical health. Here are some strategies to maintain good mental health:</p>
+                    <h3>Physical Activity</h3>
+                    <p>Regular physical activity can reduce anxiety and improve mood. Even a short walk can make a difference.</p>
+                    <h3>Healthy Eating</h3>
+                    <p>A balanced diet can support brain health and mood regulation.</p>
+                    <h3>Adequate Sleep</h3>
+                    <p>Quality sleep is essential for mental health. Aim for 7-9 hours per night.</p>
+                    <h3>Stress Management</h3>
+                    <p>Techniques such as mindfulness, meditation, and deep breathing can help manage stress.</p>
+                    <h3>Social Connection</h3>
+                    <p>Maintaining relationships and social connections is vital for mental well-being.</p>
+                    <img src="Images/Self-care.jpeg" alt="Social Connection">
+            </section>
+            
+            <!--Seeking Help-->
+            <section id="help" class="content-section">
+                <h2>Seeking Help for Mental Health Issues</h2>
+                    <p>It's important to seek help if you're experiencing mental health difficulties. Here are some options:</p>
+                    <h3>Talk to a Healthcare Provider</h3>
+                    <p>Your primary care doctor can assess your mental health and refer you to a specialist if needed.</p>
+                    <h3>Mental Health Professionals</h3>
+                    <p>Psychiatrists, psychologists, counselors, and therapists are trained to help with mental health issues.</p>
+                    <h3>Support Groups</h3>
+                    <p>Connecting with others who have similar experiences can provide valuable support and understanding.</p>
+                    <h3>Crisis Services</h3>
+                    <p>If you're in crisis, helplines and emergency services are available 24/7.</p>
+                    <div class="info-box">
+                        <h3>Remember!</h3>
+                        <p>Seeking help is a sign of strength, not weakness. Mental health conditions are treatable.</p>
+                    </div>
+                    <img src="Images/Help.jpeg" alt="therapist having a group session ">
+            </section>
+
+            <!--Resource Section-->
+            <section id="resource" class="content-section">
+                <h2>Mental Health Resources</h2>
+                    <p>There are many resources available to support mental health:</p>
+                    <h3>National Organizations</h3>
+                    <ul class="resources-list">
+                        <li><a href="#">Mental Health Foundation</a></li>
+                        <li><a href="#">Mind</a></li>
+                        <li><a href="#">Samaritans</a></li>
+                        <li><a href="#">Rethink Mental Illness</a></li>
+                    </ul>
+                    <h3>Online Resources</h3>
+                    <ul class="resources-list">
+                        <li><a href="#">NHS Mental Health Services</a></li>
+                        <li><a href="#">Mental Health Apps and Tools</a></li>
+                        <li><a href="#">Self-Help Resources</a></li>
+                    </ul>   
+            </section>    
+        </div>
+        <a href="#" class="go-to-top" aria-label="Go to top of page">↑</a>
+    </div>
+</main>
+
+<!--footer-->
+<footer>
+    <div class="wrapper footer-content">
+        <h3>About Us</h3>
+        <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+        <div class = "footer-section">
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="table.html">Programs</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="team.html">Team</a></li>
+            </ul>
+        </div>
+        <div class ="footer-section">
+            <h3>Contact</h3>
+            <p>Email: info.goodhealth@gmail.com</p>
+            <p>Phone: +94 723225774 </p>
+        </div>
+        <div class="footer-section">
+            <h3>Page editors</h3>
+            <ul>
+                <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                <li><a href="pageEditor_ST4.html">Student 4</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class ="wrapper footer-bottom">
+        <p>&copy; 2025 Group 9 Subgroup 7</p>
+        <p>Web Design & Development Coursework</p>
+    </div>
+</footer>
+</body>
+</html>

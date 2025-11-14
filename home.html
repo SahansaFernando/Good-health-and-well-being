@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Good Health and Well-being </title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero{
+            background-image: url('green.jpg');
+            background-size: cover; 
+            color: white;
+            text-align:center;
+            padding: 5rem 2rem;
+            position: relative;
+        }
+        .hero::before{
+            content:'';
+            position:absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5) ;
+
+        }
+        .hero-content{
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .hero h1{
+            font-size: 3rem;
+            margin-bottom:1rem;
+            color: white;
+        }
+
+        .hero p{
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .content-tiles{
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .content-tile{
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+        }
+        .content-tile:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .tile-image{
+            height:200px;
+            overflow:hidden;
+        }
+
+        .tile-image img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+            
+
+        }
+
+        .content-title: hover .tle-image img{
+            transform: scale(1.1);
+        }
+
+        .tile-content{
+            padding:1.5rem
+        }
+
+        .tile-content h3{
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+
+
+        }
+        .tile-content p{
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                     Well-being</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href=" profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        </ul>
+                        </nav>
+                        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Good Health and Well-being</h1>
+                <p>A healthier you means a stronger world. Let's build it, one healthy choice at a time</p>
+                <a href="#learn-more" class="btn">Learn More</a>
+                </div>
+                </section>
+
+                <section id ="learn-more" class="wrapper mt-3">
+                    <h2 class="text-center">Our Mission</h2>
+                    <p> creating sustainable solutions that ensures every person has access to mental health, 
+                        physical health, Nutrition and Community Health. 
+                        We believe that health is a basic human right and the foundation for prosperous society.
+                    </p>
+
+                    <div class="content-tiles">
+                        <a href="content_ST1.html"
+                        class="content-tile">
+                        <div class="tile-image">
+                            <img src="mentalhealth.jpg"
+                            alt="Mental Health">
+                        </div>
+                            <div class = "tile-content">
+                                <h3>Mental Health</h3>
+                                <p>Learn about mental health 
+                                    awareness and support resources
+                                </p>
+                                <span class="btn btn-secondary">Read More</span>
+                            </div>
+                    </a>
+                    
+
+                    <a href="content_ST2.html"
+                        class="content-tile">
+                        <div class="tile-image">
+                            <img src="physicalhealth.jpg" alt="Physical-Health">
+                            </div>
+                            <div class = "tile-content">
+                                <h3>Physical Health</h3>
+                                <p>Discover tips and resources for maintaining physical health</p>
+                                <span class="btn btn-secondary">Read More</span>
+                                </div>
+                            </a>
+                            <a href="content_ST3.html " class="content-tile">
+                                <div class="tile-image">
+                                    <img src="nutrition.jpg"
+                                    alt="Nutrition">
+                                </div>
+                                <div class="tile-content">
+                                    <h3>Nutrition</h3>
+                                    <p>Explore healthy eating habits and nutritional information</p>
+                                    <span class="btn btn-secondary">Read more
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="content_ST4.html" class="content-tile">
+                                <div class = "tile-image">
+                                    <img src="communityhealth.jpg"
+                                    alt="Community-Health">
+
+                                </div>
+                                <div class = "tile-content">
+                                    <h3>Community Health</h3>
+                                    <p>Find out how to support health initiatives in your community.</p>
+                                    <span class="btn btn-secondary">Read More</span>
+
+                                </div>
+                            </a>
+                        </div>
+                </section>
+
+    </main>
+
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class = "footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class ="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info.goodhealth@gmail.com</p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class ="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

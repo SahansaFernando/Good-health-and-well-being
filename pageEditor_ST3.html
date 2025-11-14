@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student - ST3</title>
+
+    <link rel="stylesheet" href="style.css"> <!-- External CSS link -->
+    <link rel="stylesheet" href="pageEditor_validator.css">
+    <style>
+        .header-content{
+            display: flex;
+  justify-content: space-between;
+  align-items: center;
+        }
+
+        header {
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+  position: relative;
+}
+    </style>
+    
+
+</head>
+<body>
+    
+    <!-- Update the header and the footer to be consistent with the rest of the pages you implemented -->
+
+    <header>
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "health-logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and Well-being</div>
+            </div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href=" profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="stud">
+        <h2>Thimansa Weragodage, Student 3</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!-- Update those first three sections for the pages you were responsible to implement -->
+
+            <section class="feedback">
+                <h2 id="feedback">Feedback Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The feedback page was implemented using HTML5 elements to create a structured and accessible form.
+                            A combination of HTML elements and CSS styling is used in this page to create an intuitive user interface to collect feedback from user.
+                        </p> 
+                        <p>Key HTML elements and styles used in feedback page:</p>
+                        <ul class="point">
+                            <li><code>&lt;form&gt;</code>: to create a HTML form for user input</li>
+                            <li><code>&lt;fieldset&gt; </code>and <code>&lt;legend&gt;</code>: to group related data in a form and to define a caption for it</li>
+                            <li><code>&lt;input&gt;</code>: allows user to enter data and it depends on the type attribute(text, email, tel, etc.)</li>
+                            <li><code>&lt;label&gt;</code>: gives descriptive text for several form elements(&lt;input&gt; &lt;textarea&gt;) </li>
+                            <li><code>&lt;select&gt;</code> and <code>&lt;option&gt;</code>: define a drop-down list</li>
+                            <li><code>&lt;textarea&gt;</code>: defines a multi-line input area</li>
+                        </ul>
+
+                        
+                        <ul class="point">
+                            <li><code>display: inline-flex</code>and<code>direction:rtl</code>; allows elements inside to be aligned horizontally  and sets the text direction to left to right</li>
+                            <li><code>cursor: pointer</code>indicates stars are clickable and changes mouse pointer into a hand when hovering stars</li>
+                            <li><code>input:checked ~ label</code> and <ccode>color: gold;</ccode>selects all labels after a checked input and changes the color of the selected stars into gold</li>
+                            <li><code>display: flex;</code>aligns elements in a row</li>
+                            <li>Using <code>gap</code>and <code>margin</code> to make the page more user friendly</li>
+                            <li><code>display: grid;</code>and <code>grid-template-columns: repeat(2, 1fr);</code>arranges the relevant items in a grid layout and creates two equal columns</li>
+                            
+                        </ul>
+                    
+                    <h3>Accessibility</h3>
+                        <p>Accessibility is one of the key consideration implementing this feedback page</p>
+                        <ul class="point">
+                            <li>All form controls have associated <code>&lt;label&gt;</code> elements</li>
+                            <li>Required fields are marked with visual indicators (*)</li>
+                            <li>Fieldsets and legends provide semantic grouping of related form controls</li>
+                            <li>Form elements have appropriate tab order for keyboard navigation</li>
+                            <li>Input validation attributes like required, pattern, and maxlength help users enter correct data</li>
+                            <li>The star rating system is designed to be keyboard accessible</li>
+                            <li>Color contrast meets WCAG standards for readability</li>
+                        </ul>
+                    
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST3.html#feedVal">Validation Page</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                    <h3>Link to the page</h3>
+                        <p><a href="feedback.html"> Go to Feedback Page</a></p>
+            </section>
+
+            <section>
+                <h2 id="team">Team Page</h2>
+                    <h3>Technical Description</h3>
+                    <p>
+                        The team page showcases the members of the project team using a responsive grid layout with interactive card elements. The page implements modern CSS techniques to create an engaging user experience.
+                    </p>
+                    <p>
+                        Key HTML elements used include:
+                    </p>
+                    <ul class="point">
+                        <li><code>&lt;section&gt;</code> - For semantic content organization</li>
+                        <li><code>&lt;div&gt;</code> with appropriate class names for structural elements</li>
+                        <li><code>&lt;img&gt;</code> - For team member photos</li>
+                        <li><code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> - For listing team member contributions</li>
+                    </ul>
+                    
+                    <p>
+                        Key CSS techniques used include:
+                    </p>
+                    <ul class="point">
+                        <li>CSS Grid (<code>display: grid</code>) with <code>grid-template-columns: repeat(auto-fill, minmax(250px, 1fr))</code> for responsive card layout</li>
+                        <li>CSS transitions and transforms for hover effects</li>
+                        <li>Position properties for overlay effects on team member cards</li>
+                        <li>CSS <code>:hover</code> pseudo-class for interactive elements</li>
+                        <li>Box shadow for card styling</li>
+                        <li>Overflow handling for image containers</li>
+                    </ul>
+                    <h3>Accessibility</h3>
+                    <p>
+                        Accessibility features implemented in the team page include:
+                    </p>
+                    <ul class="point">
+                        <li>Semantic HTML structure for screen reader compatibility</li>
+                        <li>Appropriate alt text for all team member images</li>
+                        <li>Keyboard accessibility with <code>tabindex="0"</code> on interactive card elements</li>
+                        <li>Sufficient color contrast between text and background</li>
+                        <li>Focus states for keyboard navigation</li>
+                        <li>Responsive design that works on various screen sizes and devices</li>
+                    </ul>
+                        
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST3.html#teamVal">Go to Validation page</a></p> <!-- Update the path to link the Page Editor with the validation page and make it jump to the marker that contains a snapshot for the splash page -->
+
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="team.html">Go to Team page</a></p>
+            </section>
+
+            <section>
+                <h2 id="content3">Content Page</h2>
+                    <h3>Technical Description</h3>
+                    <p>
+                        The content page provides educational content about healthy eating and nutrition using a combination of text, images, and interactive elements. The page is structured with semantic HTML and styled with CSS to create an engaging learning experience.
+                    </p>
+                    <p>
+                        Key HTML elements used include:
+                    </p>
+                    <ul class="point">
+                        <li><code>&lt;section&gt;</code> - For organizing content into logical sections</li>
+                        <li><code>&lt;nav&gt;</code> - For the page navigation menu</li>
+                        <li><code>&lt;h1&gt;</code> through <code>&lt;h3&gt;</code> - For hierarchical headings</li>
+                        <li><code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> - For lists of information</li>
+                        <li><code>&lt;img&gt;</code> - For illustrative images</li>
+                        <li><code>&lt;div&gt;</code> with class names for card and grid layouts</li>
+                    </ul>
+                    
+                    <p>
+                        Key CSS techniques used include:
+                    </p>
+                    <ul class="point">
+                        <li>CSS Grid (<code>display: grid</code>) for the nutrition card layout</li>
+                        <li>CSS transitions for hover effects on cards</li>
+                        <li>Custom styling for information boxes and tips sections</li>
+                        <li>Responsive design techniques for different screen sizes</li>
+                        <li>CSS for navigation menu styling</li>
+                        <li>Background colors and border-radius for visual appeal</li>
+                    </ul>
+                    <h3>Accessibility</h3>
+                    <p>
+                        Accessibility considerations in the nutrition page include:
+                    </p>
+                    <ul class="point">
+                        <li>Semantic HTML structure for screen reader compatibility</li>
+                        <li>Proper heading hierarchy for content organization</li>
+                        <li>Descriptive alt text for all images</li>
+                        <li>Sufficient color contrast for readability</li>
+                        <li>Responsive design that works on various devices</li>
+                        <li>Navigation with anchor links for easy access to different sections</li>
+                        <li>Consistent styling and layout for predictable user experience</li>
+                    </ul>
+                    
+                        
+
+                    <h3>Link to the validation page</h3> <!-- Update the path to link the Page Editor with the splash page -->
+                        <p><a href="validation_ST3.html#content3Val">Go to validation page</a></p>
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="content_ST3.html">Go to Nutrition Page</a></p>
+            </section>
+
+            <section>
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                <p>
+                    During the implementation of these pages, I encountered several challenges that provided valuable learning opportunities:
+                </p>
+                
+                <h5>Form Validation and Accessibility</h5>
+                <p>
+                    Creating an accessible feedback form with proper validation was challenging. I learned that combining HTML5 validation attributes with clear visual indicators helps users understand form requirements. I also discovered the importance of using fieldsets and legends for grouping related form controls, which improves the experience for screen reader users.
+                </p>
+                
+                <h5>Responsive Grid Layouts</h5>
+                <p>
+                    Implementing responsive grid layouts for the team member cards and nutrition information required careful planning. I learned to use CSS Grid with auto-fill and minmax functions to create layouts that adapt to different screen sizes without media queries. This approach made the pages more maintainable and responsive across devices.
+                </p>
+                
+                <h5>Interactive Elements</h5>
+                <p>
+                    Creating interactive elements like the star rating system and team member cards with hover effects taught me about CSS transitions and transforms. I learned to balance visual appeal with performance by using efficient CSS properties and avoiding unnecessary JavaScript.
+                </p>
+                
+                <h5>Content Organization</h5>
+                <p>
+                    Organizing educational content on the nutrition page in a way that's both informative and engaging was challenging. I learned to use a combination of headings, lists, cards, and images to break up text and make the content more digestible. I also discovered the importance of using anchor links for navigation within long pages.
+                </p> 
+            </section>
+
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                <p>
+                    The pages I created comply with Janet regulations for web page publication in several ways:
+                </p>
+                
+                <h5>Accessibility Standards</h5>
+                <p>
+                    All pages were developed with accessibility in mind, following WCAG 2.1 guidelines. This includes proper semantic HTML structure, appropriate alt text for images, sufficient color contrast, and keyboard accessibility. These measures ensure that the website is usable by people with various disabilities, which is a key requirement for Janet-hosted websites.
+                </p>
+                
+                <h5>Data Protection</h5>
+                <p>
+                    The feedback form was designed with data protection principles in mind. It only collects necessary information and clearly indicates which fields are required. This aligns with Janet's requirements for handling personal data in compliance with data protection regulations.
+                </p>
+                
+                <h5>Content Standards</h5>
+                <p>
+                    All content on the pages is educational, factual, and appropriate for an academic environment. The nutrition information is based on established health guidelines, and the team page presents professional information about team members. This adheres to Janet's content standards for educational websites.
+                </p>
+                
+                <h5>Technical Standards</h5>
+                <p>
+                    The pages were developed using standard HTML5 and CSS3, without reliance on proprietary technologies. They were validated using W3C validators to ensure compliance with web standards. This approach aligns with Janet's technical requirements for web development.
+                </p>
+                   
+                    
+            </section>
+
+            <section>
+                <h2 id="ref">References</h2>
+                    <ul class="ref">
+                        <li>W3Schools. <i>HTML Tutorial.</i> W3Schools, <a href="https://www.w3schools.com/html/">https://www.w3schools.com/html/</a>. Accessed 10 Mar. 2025</li>
+                        <li>iStock (2025) <i>iStock.</i> Available at: <a href="https://www.istockphoto.com/""></a> (Last accessed: 09 Mar. 2025).</li>
+                        <li>Duckett, J., 2011. HTML and CSS: Design and Build Websites,<i>John Willey&Sons. Inc. Indianappolis.</i></li>
+                        <li>Encyclopædia Britannica. <i>Human Nutrition.</i> Britannica, <a href="https://www.britannica.com/science/human-nutrition">https://www.britannica.com/science/human-nutrition</a>. Accessed 07 Mar. 2025.</li>
+                        <li>MedlinePlus. <i>Nutrition.</i> U.S. National Library of Medicine, <a href="https://medlineplus.gov/nutrition.html">https://medlineplus.gov/nutrition.html</a>. Accessed 10 Mar. 2025.</li>
+                    </ul>
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+            <ul class="point">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul class="point"> 
+                        <li><a href="pageEditor_ST1.html#splash">Splash page</a></li>
+                        <li><a href="pageEditor_ST1.html#volunteer">Volunteer page</a></li>
+                        <li><a href="pageEditor_ST1.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST2.html#home">Home page </a></li>
+                        <li><a href="pageEditor_ST2.html#table">Table page</a></li>
+                        <li><a href="pageEditor_ST2.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul class="point">
+                        <li><a href="#feedback">Feedback page</a> </li>
+                        <li><a href="#team">Team page</a></li>
+                        <li><a href="#content3">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST4.html#profile">Profile page </a></li>
+                        <li><a href="pageEditor_ST4.html#sitemap">Sitemap page</a></li>
+                        <li><a href="pageEditor_ST4.html#content_4">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    
+        <footer>
+            <div class="wrapper footer-content">
+                <h3>About Us</h3>
+                <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+                <div class = "footer-section">
+                    <h3>Quick links</h3>
+                    <ul class="point">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Programs</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                    </ul>
+                </div>
+                <div class ="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info.goodhealth@gmail.com</p>
+                    <p>Phone: +94 723225774 </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Page editors</h3>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                        <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                        <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                        <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class ="wrapper footer-bottom">
+                <p>&copy; 2025 Group 9 Subgroup 7</p>
+                <p>Web Design & Development Coursework</p>
+            </div>
+        </footer>
+    
+</body>
+</html>

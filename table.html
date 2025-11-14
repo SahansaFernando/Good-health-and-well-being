@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table - Good Health and Well-being</title>
+    <link rel = "stylesheet" href="style.css">
+    <style>
+        .programs-container{
+            padding: 2rem 0;
+        }
+
+        .programs-table{
+            width:100%;
+            max-width: 1200px;
+            border-collapse: collapse;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow:0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+
+        }
+
+        .programs-table th, .programs-table td {
+            padding: 1.5rem; /* Increase padding for better spacing */
+            font-size: 1.1rem; /* Make text larger */
+        }
+
+        .programs-table th{
+            background-color:var(--primary-color);
+            color:white;
+            padding: 1rem;
+            text-align: left;
+
+        }
+
+        .programs-table th img {
+            width:40px;
+            height:40px;
+            border-radius:50%;
+            margin-right: 10px;
+            vertical-align:middle;
+
+        }
+        .programs-table th .header-content{
+            display: flex;
+            align-items:center;
+
+        }
+
+        .programs-table td{
+            padding:1rem;
+            border-bottom: 1px solid #ddd
+        }
+
+        .programs-table tr:nth-child(even){
+            background-color:#f9f9f9;
+
+        }
+        .programs-table tr:nth-child(odd) {
+            background-color: white;
+        }
+
+        .programs-table tr:hover{
+            background-color:#f1f1f1;
+
+        }
+        .programs-table .check-icon{
+            color: var(--success-color);
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .programs-table .cross-icon{
+            color: var(--warning-color);
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .logo-cell{
+            text-align: center;
+
+        }
+        .logo-cell img{
+            max-width: 120px;
+            height: auto;
+        }
+        .program-link{
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+
+        }
+        .program-link:hover{
+            text-decoration:underline;
+
+        }
+
+        .tooltip{
+            position:relative;
+            display:inline-block;
+        }
+
+        .tooltip .tooltiptext{
+            visibility: hidden;
+            width: 200px;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 5px;
+            position: absolute;
+            z-index: 1;
+            bottom: 125%;
+            left: 50%;
+            margin-left: -100px;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                     Well-being</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html" class="active">Table</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        </ul>
+                        </nav>
+                        </div>
+    </header>
+    <main>
+        <div class="wrapper">
+            <h1>Health and Well-being programs</h1>
+            <div class="programs-container"></div>
+                <table class="programs-table">
+                    <thead>
+                        <tr>
+                            <th colspan="4" class="logo-cell">
+                                <img src="logo.jpg" alt="Good Health and Well-being logo">
+                            </th>
+                        </tr>
+                        <tr>
+                            <th>
+                                <!--img src="images/program-icon.png" alt="Program"--> Program Name
+                            </th>
+                            <th>
+                                <!--img src="images/location-icon.png" alt="Location"--> Location
+                            </th>
+                            <th>
+                                <!--img src="images/duration-icon.png" alt="Duration"--> Duration
+                            </th>
+                            <th>
+                                <!--img src="images/availability-icon.png" alt="Availability"--> Available
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="#" class="program-link">Mental Health Awareness</a></td>
+                            <td>Online</td>
+                            <td>4 Weeks</td>
+                            <td class="check-icon">✓</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Physical Fitness Challenge</a></td>
+                            <td>Community Centers</td>
+                            <td>8 Weeks</td>
+                            <td class="check-icon">✓</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Nutrition Masterclass</a></td>
+                            <td>Online and In-person</td>
+                            <td>6 Weeks</td>
+                            <td class="check-icon">✓</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Stress Management</a></td>
+                            <td>Online</td>
+                            <td>3 Weeks</td>
+                            <td class="check-icon">✓</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Sleep Improvement Workshop</a></td>
+                            <td>Health Centers</td>
+                            <td>2 Weeks</td>
+                            <td class="cross-icon">✗</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Community Health Fair</a></td>
+                            <td>Various Locations</td>
+                            <td>1 Day</td>
+                            <td class="check-icon">✓</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Elderly Wellness Program</a></td>
+                            <td>Senior Centers</td>
+                            <td>Ongoing</td>
+                            <td class="check-icon">✓</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#" class="program-link">Youth Mental Health First Aid</a></td>
+                            <td>5 Schools and Online</td>
+                            <td>5 Weeks</td>
+                            <td class="cross-icon">✗</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+    </main>
+
+    
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class = "footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class ="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info.goodhealth@gmail.com</p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class ="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
+    

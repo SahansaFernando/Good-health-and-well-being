@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Editor Student 4</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pageEditor_validator.css">
+</head>
+<body>
+    <!--header-->
+    <header>
+        <div class="wrapper header-content">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Good Health and Well-being Logo">
+                <div class="logo-text">Good Health and Well-being</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+
+    <section class="stud">
+        <h2>Sahansa Fernando,Student Number-04</h2>
+    </section>
+
+    <div class="container">
+        <!-- Main content area -->
+        <main>
+
+            <!--profile page-->
+            <section>  
+                <h2 id="profile">Profile Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>For the profile page, I implemented a responsive grid layout using CSS Grid to create a two-column structure that adapts to different screen sizes. The page is divided into a sidebar containing personal information and a main content area with various sections.</p>
+                        
+                        <p>Key HTML elements used include:</p>
+                        <ul class="point">
+                            <li><strong>Section and div elements</strong> - Used to create semantic structure and group related content</li>
+                            <li><strong>Form elements</strong> - Implemented a contact form with proper labels and required attributes</li>
+                            <li><strong>SVG</strong> - Used for creating circular skill indicators with percentage displays</li>
+                            <li><strong>Tables</strong> - Implemented for the volunteering availability schedule</li>
+                        </ul>
+                        <br>
+                        <p>Key CSS properties and techniques used:</p>
+                        <ul class="point">
+                            <li><strong>CSS Grid</strong> - For the overall page layout and skills section</li>
+                            <li><strong>Flexbox</strong> - For aligning items within cards and sections</li>
+                            <li><strong>Border-radius</strong> - For creating circular profile image and rounded corners</li>
+                            <li><strong>Box-shadow</strong> - For adding depth to cards and containers</li>
+                            <li><strong>SVG styling</strong> - For creating the circular progress indicators</li>
+                            <li><strong>Transitions</strong> - For hover effects on cards and social links</li>
+                        </ul>
+                        <br>
+                    <h3>Accessibility</h3>
+                        <p>To ensure the profile page is accessible to all users, I implemented the following features:</p>
+                        <ul class="point">
+                            <li>Semantic HTML structure with appropriate heading levels</li>
+                            <li>Descriptive alt text for all images</li>
+                            <li>Proper form labeling with explicit associations between labels and form controls</li>
+                            <li>Sufficient color contrast between text and background</li>
+                            <li>Responsive design that works on various screen sizes and devices</li>
+                            <li>Keyboard navigable elements with visible focus states</li>
+                            <li>ARIA attributes where appropriate to enhance screen reader compatibility</li>
+                        </ul>
+                    
+                    <h3>Link to the validation page</h3>
+                        <p><a href="validation_ST4.html#profileVal" target="_blank">View the validation report for the Profile page</a></p>
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="profile.html">View the Profile page</a></p>
+            </section>
+
+            <!--Sitemap page-->
+            <section> 
+                <h2 id="sitemap">Sitemap Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The sitemap page features an interactive SVG diagram that visually represents the website structure. This implementation required careful planning to create a clear visual hierarchy while ensuring the diagram is both interactive and accessible.</p>
+                        
+                        <p>Key HTML elements used include:</p>
+                        <ul class="point">
+                            <li><strong>SVG</strong> - The core element used to create the interactive sitemap diagram</li>
+                            <li><strong>SVG elements</strong> - rect, line, text, and path elements to create the visual components</li>
+                            <li><strong>Anchor tags</strong> - Wrapped around SVG elements to make them clickable and link to respective pages</li>
+                            <li><strong>Section elements</strong> - For organizing the page content</li>
+                        </ul>
+                        <br>
+                        <p>Key CSS properties and techniques used:</p>
+                        <ul class="point">
+                            <li><strong>SVG styling</strong> - Custom styling for nodes, connections, and text</li>
+                            <li><strong>Hover and focus states</strong> - For interactive elements</li>
+                            <li><strong>Transitions</strong> - For smooth visual feedback on interaction</li>
+                            <li><strong>Responsive container</strong> - To ensure the SVG is viewable on different screen sizes</li>
+                            <li><strong>Overflow handling</strong> - To allow scrolling for the diagram on smaller screens</li>
+                        </ul>
+                        <br>
+                    <h3>Accessibility</h3>
+                        <p>Making an SVG diagram accessible presented unique challenges. I implemented the following features to ensure accessibility:</p>
+                        <ul class="point">
+                            <li>Keyboard navigability for all interactive elements in the SVG</li>
+                            <li>ARIA labels for each node to provide context for screen readers</li>
+                            <li>Tabindex attributes to ensure proper focus order</li>
+                            <li>JavaScript to handle keyboard events (Enter and Space) for SVG interaction</li>
+                            <li>Sufficient color contrast for all text and visual elements</li>
+                            <li>Descriptive link text for all navigation elements</li>
+                            <li>Responsive design considerations to ensure usability on various devices</li>
+                        </ul>
+                    
+                    <h3>Link to the validation page</h3>
+                        <p><a href="validation_ST4.html#sitemapVal"target="_blank">View the validation report for the Sitemap page</a></p>
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="sitemap.html">View the Sitemap page</a></p>
+            </section>
+
+            <!--Content page-->
+            <section> 
+                <h2 id="content_4">Content Page</h2>
+                    <h3>Technical Description</h3>
+                        <p>The Community Health content page provides comprehensive information about community health initiatives. I structured the page to be both informative and visually engaging, with clear navigation to different sections.</p>
+                        
+                        <p>Key HTML elements used include:</p>
+                        <ul class="point">
+                            <li><strong>Section elements</strong> - For organizing content into logical sections</li>
+                            <li><strong>Navigation</strong> - In-page navigation with anchor links to different sections</li>
+                            <li><strong>Unordered and ordered lists</strong> - For presenting information in a structured format</li>
+                            <li><strong>Images</strong> - To illustrate concepts and enhance visual appeal</li>
+                            <li><strong>Info boxes</strong> - For highlighting important information</li>
+                        </ul>
+                        <br>
+
+                        <p>Key CSS properties and techniques used:</p>
+                        <ul class="point">
+                            <li><strong>CSS Grid</strong> - For the community cards layout</li>
+                            <li><strong>Flexbox</strong> - For aligning content within sections</li>
+                            <li><strong>Custom backgrounds</strong> - For different sections to create visual separation</li>
+                            <li><strong>Transitions</strong> - For hover effects on cards and links</li>
+                            <li><strong>Media queries</strong> - To ensure responsiveness across devices</li>
+                            <li><strong>Box-shadow and border-radius</strong> - For card styling and visual appeal</li>
+                        </ul>
+                        <br>
+                    <h3>Accessibility</h3>
+                        <p>To ensure the content page is accessible to all users, I implemented the following features:</p>
+                        <ul class="point">
+                            <li>Semantic HTML structure with proper heading hierarchy</li>
+                            <li>ARIA labels for the navigation section</li>
+                            <li>Descriptive alt text for all images</li>
+                            <li>Sufficient color contrast for text readability</li>
+                            <li>Skip navigation functionality for keyboard users</li>
+                            <li>Responsive design that adapts to different screen sizes</li>
+                            <li>"Go to top" button for easy navigation on long pages</li>
+                        </ul>
+                    
+                    <h3>Link to the validation page</h3>
+                        <p><a href="validation_ST4.html#contentVal">View the validation report for the Content page</a></p>
+                        
+                    <h3>Link to the page</h3>
+                        <p><a href="content_ST4.html">View the Content page</a></p>
+            </section>
+
+             <!--Challenges-->
+            <section> 
+                <h2 id="challenge"> Challenges and Lessons Learned</h2>
+                    <p>Throughout the implementation of these pages, I encountered several challenges that provided valuable learning opportunities:</p>
+                    
+                    <h3>SVG Implementation for Sitemap</h3>
+                    <p>Creating an accessible and interactive SVG diagram for the sitemap was particularly challenging. I had to learn about SVG accessibility best practices and implement JavaScript to ensure keyboard navigation worked properly. This taught me the importance of considering accessibility from the beginning of the design process rather than trying to add it later.</p>
+                    
+                    <h3>Responsive Design for Complex Layouts</h3>
+                    <p>The profile page's complex layout with multiple sections required careful planning to ensure it remained usable on mobile devices. I learned to use CSS Grid and Flexbox together effectively, and to test frequently on different screen sizes during development.</p>
+                    
+                    <h3>Cross-Browser Compatibility</h3>
+                    <p>Ensuring the SVG skill circles and other interactive elements worked consistently across browsers required additional testing and refinement. This reinforced the importance of progressive enhancement and not relying on features that might not be supported in all browsers.</p>
+                    
+                    <h3>Content Organization</h3>
+                    <p>Structuring the community health content in a way that was both comprehensive and easy to navigate required several iterations. I learned the value of creating clear information architecture before beginning implementation, and how to use in-page navigation effectively.</p>
+            </section>
+
+             <!--Compliance-->
+            <section>
+                <h2 id="compliance"> Compliance</h2>
+                    <p>All pages I developed comply with Janet regulations for web page publication in the following ways:</p>
+                    
+                    <h3>Accessibility Compliance</h3>
+                    <p>The pages meet WCAG 2.1 Level AA standards, ensuring they are accessible to users with disabilities. This includes proper semantic structure, sufficient color contrast, keyboard navigability, and appropriate alt text for images.</p>
+                    
+                    <h3>Security Considerations</h3>
+                    <p>Form inputs include proper validation to prevent malicious input, and all links to external sites open in new tabs with appropriate security attributes. No sensitive user data is collected or stored.</p>
+                    
+                    <h3>Copyright and Intellectual Property</h3>
+                    <p>All images used are either created specifically for this project, sourced from copyright-free resources, or used with appropriate attribution. Content is original and properly cited where external information is referenced.</p>
+                    
+                    <h3>Technical Standards</h3>
+                    <p>The pages use valid HTML5 and CSS3, as confirmed by W3C validation. They are responsive and function correctly across modern browsers and devices, meeting Janet's technical requirements for hosted web content.</p>
+            </section>
+
+            <!--References-->
+            <section>
+                <h2 id="ref">References</h2>
+                <ul class="ref">
+                    <li>MDN Web Docs (2025) <i>SVG: Scalable Vector Graphics.</i> Available at: <a href="https://developer.mozilla.org/en-US/docs/Web/SVG" target="_blank">https://developer.mozilla.org/en-US/docs/Web/SVG</a> (Last accessed: 9 March 2025).</li>
+                    <li>validator  (2025) <i>The W3C Markup Validation Service</i> Available at: <a href="https://validator.w3.org/#validate_by_upload" target="_blank">https://validator.w3.org/#validate_by_upload</a> (Last accessed: 9 March 2025).</li>
+                    <li>istockphoto (2025) <i>i stock</i> Available at: <a href="https://www.istockphoto.com/" target="_blank">https://www.istockphoto.com/</a> (Last accessed: 8 march 2025).</li>
+                    <li>United Nations (2025) <i>Sustainable Development Goals.</i> Available at: <a href="https://sdgs.un.org/goals" target="_blank">https://sdgs.un.org/goals</a> (Last accessed: 9 March 2025).</li>
+                </ul>
+            </section>
+
+            <p class="top"><a href="#top">Go top</a></p>
+        </main>
+
+        <!-- Sidebar area -->
+        <aside>
+            <h3>Core pages developed:</h3>
+
+            <ul class="point">
+                <li>Student 1</li>
+                    <ul class="point"> 
+                        <li><a href="pageEditor_ST1.html#splaSh">Splash page</a></li>
+                        <li><a href="pageEditor_ST1.html#volunteer">Volunteer page</a></li>
+                        <li><a href="pageEditor_ST1.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST2.html#home">Home page </a></li>
+                        <li><a href="pageEditor_ST2.html#table">Table page</a></li>
+                        <li><a href="pageEditor_ST2.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul class="point">
+                        <li><a href="pageEditor_ST3.html#feedback">Feedback page</a> </li>
+                        <li><a href="pageEditor_ST3.html#team">Team page</a></li>
+                        <li><a href="pageEditor_ST3.html#content">Content page</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul class="point">
+                        <li><a href="#profile">Profile page </a></li>
+                        <li><a href="#sitemap">Sitemap page</a></li>
+                        <li><a href="#content_4">Content page</a></li>
+                    </ul>
+                <li><a href="#challenge">Challenges and Lessons Learned</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#ref">References</a></li>
+            </ul>
+        </aside>
+    </div>
+
+     <!--footer-->
+     <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class="footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:info@goodhealth.org">info@goodhealth.org</a></p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+</body>
+</html>
+

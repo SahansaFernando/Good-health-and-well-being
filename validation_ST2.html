@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation page - Good Health and well being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align:left;
+    margin: auto;
+}
+main {
+    flex: 3;
+}
+aside {
+    flex: 1;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+}
+section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+}
+/*header, footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}*/
+
+.ref li{
+    list-style: none;
+    padding-bottom: 9px;
+}
+
+aside a{
+    text-decoration : none;
+}
+
+aside li{
+    padding-bottom: 4px;
+}
+
+.stud {
+    text-align: center;
+    line-height: 0;
+    background-color: #95bd91ef;
+    color: white;
+    margin-top: 8px;
+}
+
+.top {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+}
+        
+.top a {
+    padding: 10px 20px; /* Adds padding for button-like feel */
+    background-color: #46b782; /* Button color */
+    color: rgb(255, 255, 255); /* Text color */
+    text-decoration: none; /* Removes underline */
+    border-radius: 20px; /* Rounds the corners */
+    font-size: 12px; /* Adjust font size */
+    font-weight: bold; /* Make the text stand out */
+}
+
+.top a:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+
+img{
+    width: 90%;
+}
+.point{
+    text-align:left;
+    margin: auto;
+    list-style-position: inside; /* Moves bullets inside the container */
+    padding: 0;                  
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class="logo">
+                <img src="logo.jpg" alt="Good Health and Well-being Logo">
+                <div class="logo-text">Good Health and Well-being</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="stud">
+        <h2>Alisha Silva - Student 2</h2>
+    </section>
+    <div class="container wrapper">
+        <main>
+            <section>
+                <h2 id="homeval">Home Page Validation report</h2>
+                <p>The home page was validated using the W3C Markup validation
+                    service. The validation process identified the following results:
+                </p>
+
+                <div class="validation-result validation success">
+                    <h3>HTML Validation</h3>
+                    <p>The HTML structure passed validation with no errors</p>
+                </div>
+                <p>The home page demonstrates good HTML structure with proper use of semantic elements.
+                     The hero section with background image and content tiles are implemented correctly. 
+                     The page is responsive and follows accessibility guidelines.</p>
+
+                     <p>Screenshot of home page validation results:</p>
+                     <img src="homevali.png" alt="Home page validation screenshot">
+                     <h3>Back to page editor page</h3>
+                     <p><a href="pageEditor_ST2.html#home">Return to home page description</a></p>
+                     
+                
+                    
+
+
+            </section>
+
+            <section>
+                <h2 id="tableVal">Table page validation report</h2>
+                <p>The table page was validated using the W3C Markup Validation Service. The validation process identified the following results:</p>
+                <div class="validation-result validation-success">
+                    <h3>HTML Validation</h3>
+                    <p>The HTML structure passed validation with no errors.</p>
+                </div>
+                <div class="validation-result validation-success">
+                    <h3>CSS Validation</h3>
+                    <p>All CSS styles passed validation with no errors.</p>
+                </div>
+                <p>Screenshot of validation results:</p>
+                <img src="tablevali.png" alt="table page validation screenshot">
+
+                <h3>Back to Page Editor page</h3>
+                <p><a href="pageEditor_ST2.html#tablePage">Return to table page description</a></p>
+            </section>
+
+            <section>
+                <h2 id ="contentVal">Content page validation report</h2>
+                <p><p>The content page  was validated using the W3C Markup Validation Service. The validation process identified the following results:</p>
+                <div class="validation-result validation-success">
+                    <h3>HTML Validation</h3>
+                    <p> The HTML structure passed validation with no errors.</p>
+                </div>
+                <div class="validation-result validation-warning">
+                    <h3>CSS Validation</h3>
+                </div>
+
+                <p>Screenshot of validation results:</p>
+                <img src="contentvali.png" alt="Content page validation screenshot">
+
+                <h3>Back to Page Editor page</h3>
+                <p><a href="pageEditor_ST2.html#content">Return to content page description</a></p>
+
+
+
+
+
+            </section>
+            <p class="top"><a href="#top">Go top</a></p>
+
+        </main>
+         <!-- Sidebar area -->
+         <aside>
+            <h3>Core pages developed:</h3>
+            <!-- Customize this to the role you undertook. Keep only the list items you were responsible to develop, delete the rest -->
+            <ul class="point">
+                <!-- Keep only the list items you were responsible to develop, delete the rest and update the links to the corresponding markers -->
+                <li>Student 1</li>
+                    <ul class="point"> 
+                        <li><a href="validation_ST1.html#splashVal">Splash page validation</a></li>
+                        <li><a href="validation_ST1.html#volunteerVal">Volunteer page validation</a></li>
+                        <li><a href="validation_ST1.html#contentVal">Content page validation</a></li>
+                    </ul>
+                <li>Student 2</li>
+                    <ul class="point">
+                        <li><a href="#homeVal">Home page validation</a></li>
+                        <li><a href="#tableVal">Table page validation</a></li>
+                        <li><a href="#contentVal">Content page validation</a></li>
+                    </ul>
+                <li>Student 3</li>
+                    <ul class="point">
+                        <li><a href="validation_ST3.html#feedVal">Feedback page validation</a> </li>
+                        <li><a href="validation_ST3.html#teamVal">Team page validation</a></li>
+                        <li><a href="validation_ST3.html#contentVal">Content page validation</a></li>
+                    </ul>
+                <li>Student 4</li>
+                    <ul class="point">
+                        <li><a href="validation_ST4.html#profileVal">Profile page validation</a></li>
+                        <li><a href="validation_ST4.html#sitemapVal">Sitemap page validation</a></li>
+                        <li><a href="validation_ST4.html#contentVal">Content page validation</a></li>
+                    </ul>
+            </ul>
+                
+        </aside>
+
+    </div>
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class = "footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class ="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info.goodhealth@gmail.com</p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+            </div>
+        <div class ="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+
+
+    
+    
+</body>
+</html>

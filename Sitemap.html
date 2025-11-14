@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sitemap</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Additional styles specific to the sitemap page */
+        .sitemap-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .sitemap-title {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .sitemap-description {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .sitemap-svg-container {
+            width: 100%;
+            overflow-x: auto;
+            margin-bottom: 2rem;
+            background-color: #dbfad6;
+            border-radius: 8px;
+            padding: 1rem;
+        }
+
+        /* SVG specific styles */
+        .node {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .node:hover rect, .node:focus rect {
+            fill:var(--primary-color);
+            fill-opacity: 0.8;
+            stroke-width: 3px;
+            
+        }
+
+        .node:hover text, .node:focus text {
+            font-weight: bold;
+            
+        }
+
+        .node text {
+            pointer-events: none;
+        }
+
+        .connection {
+            stroke: #0b0b0b;
+            stroke-width: 2;
+        }
+
+        /* Accessibility styles 
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        /* Responsive adjustments 
+        @media (max-width: 768px) {
+            .sitemap-container {
+                padding: 1rem;
+            }
+        }*/
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Good Health and Well-being Logo">
+                <div class="logo-text">Good Health and Well-being</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html" >Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html"class="active">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrapper">
+            <div class="sitemap-container">
+                <h1 class="sitemap-title">Website Sitemap</h1>
+            
+                
+                <div class="sitemap-svg-container">
+                    <svg width="100%" height="600" viewBox="-400 -100 1800 700" preserveAspectRatio="xMidYMid meet" style="background-color: #ebfedf;">
+                        <!-- Main horizontal line at the top -->
+                        <line x1="-200" y1="51" x2="1200" y2="49" class="connection" />
+                        
+                        <!-- Splash Screen (Top Center) -->
+                        <a href="SplashScreen.html" class="node" tabindex="0" aria-label="Splash screen, the entry point of the website">
+                            <rect x="350" y="-150" width="250" height="120" rx="3" fill="#b9edc7" stroke="#000000" stroke-width="2" />
+                            <text x="480" y="-90" text-anchor="middle" fill="#000000" font-size="36" font-family="serif">Splash screen</text>
+                        </a><line x1="465" y1="-29" x2="465" y2="50" class="connection" />
+
+                        
+                        <!-- Vertical lines from main horizontal line -->
+                        <line x1="-120" y1="50" x2="-120" y2="140" class="connection" />
+                        <line x1="60" y1="52" x2="60" y2="150" class="connection" />
+                        <line x1="290" y1="50" x2="290" y2="133" class="connection" />
+                        <line x1="490" y1="50" x2="490" y2="137" class="connection" />
+                        <line x1="690" y1="48" x2="690" y2="137" class="connection" />
+                        <line x1="900" y1="50" x2="900" y2="150" class="connection" />
+                        <line x1="1090" y1="50" x2="1090" y2="134" class="connection" />
+                        
+                        <!-- Home page (Left) -->
+                        <a href="home.html" class="node" tabindex="0" aria-label="Home page, the main landing page">
+                            <rect x="-220" y="136" width="165" height="80" rx="3" fill="#caf7f7" stroke="#000000" stroke-width="2" />
+                            <text x="-140" y="180" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">Home page</text>
+                        </a>
+                        
+                        <!-- Volunteer (Left) -->
+                        <a href="volunteer.html" class="node" tabindex="0" aria-label="Volunteer page, information about volunteering opportunities">
+                            <rect x="-10" y="136" width="165" height="80" rx="3" fill="#d9fcfc" stroke="#000000" stroke-width="2" />
+                            <text x="65" y="180" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">volunteer</text>
+                        </a>
+                        
+                        <!-- Table (Center-Left) -->
+                        <a href="table.html" class="node" tabindex="0" aria-label="Table page, displaying tabular data">
+                            <rect x="200" y="136" width="165" height="80" rx="3" fill="#ccf9f9" stroke="#000000" stroke-width="2" />
+                            <text x="275" y="180" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">Table</text>
+                        </a>
+                        
+                        <!-- sitemap (Center) -->
+                        <a href="sitemap.html" class="node" tabindex="0" aria-label="Profile page, user profile information">
+                            <rect x="400" y="136" width="165" height="80" rx="3" fill="#cff9f9" stroke="#000000" stroke-width="2" />
+                            <text x="470" y="180" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">   Sitemap</text>
+                        </a>
+                        
+                        <!-- Feedback (Center-Right) -->
+                        <a href="feedback.html" class="node" tabindex="0" aria-label="Feedback page, form to submit feedback">
+                            <rect x="600" y="136" width="165" height="80" rx="3" fill="#c7f9f9" stroke="#000000" stroke-width="2" />
+                            <text x="690" y="180" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">Feedback</text>
+                        </a>
+                        
+                        <!-- profile (Right-Center) -->
+                        <a href="profile.html" class="node" tabindex="0" aria-label="Sitemap page, visual representation of website structure">
+                            <rect x="800" y="136" width="165" height="80" rx="3" fill="#d1fcfc" stroke="#000000" stroke-width="2" />
+                            <text x="890" y="185" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">profile</text>
+                        </a>
+                        
+                        <!-- Team (Right) - Moved further right -->
+                        <a href="team.html" class="node" tabindex="0" aria-label="Team page, information about the team members">
+                            <rect x="1000" y="135" width="165" height="80" rx="3" fill="#cff7f7" stroke="#000000" stroke-width="2" />
+                            <text x="1090" y="180" text-anchor="middle" fill="#000000" font-size="30" font-family="serif">Team</text>
+                        </a>
+                        
+                        <!-- Home page children -->
+                        <line x1="-150" y1="215" x2="-150" y2="510" class="connection" />
+                        <line x1="-100" y1="290" x2="-150" y2="290" class="connection" />
+                        <line x1="-150" y1="348" x2="-240" y2="348" class="connection" />
+                        <line x1="-100" y1="426" x2="-152" y2="426" class="connection" />
+                        <line x1="-150" y1="481" x2="-235" y2="481" class="connection" />
+                        
+                        <!-- Mental Health -->
+                        <a href="content_ST1.html" target="blank" class="node" tabindex="0" aria-label="Mental Health section of content page">
+                            <rect x="-100" y="260" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="-30" y="295" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Mental Health</text>
+                        </a>
+                        
+                        <!-- Physical Health -->
+                        <a href="content_ST2.html" target="blank" class="node" tabindex="0" aria-label="Physical Health section of content page">
+                            <rect x="-355" y="320" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="-280" y="355" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Physical Health</text>
+                        </a>
+                        
+                        <!-- Nutrition -->
+                        <a href="content_ST3.html" target="blank" class="node" tabindex="0" aria-label="Nutrition section of content page">
+                            <rect x="-100" y="399" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="-35" y="430" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Nutrion</text>
+                        </a>
+                        
+                        <!-- Community Health -->
+                        <a href="content_ST4.html" target="blank" class="node" tabindex="0" aria-label="Community Health section of content page">
+                            <rect x="-375" y="455" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="-300" y="485" text-anchor="middle" fill="#000000" font-size="20" font-family="serif">Community Health</text>
+                        </a>
+                        
+                        <!-- Table children (Editor blocks) - Adjusted to match Home page pattern -->
+                        <line x1="490" y1="215" x2="490" y2="505" class="connection" />
+                        <line x1="560" y1="304" x2="490" y2="304" class="connection" />
+                        <line x1="490" y1="355" x2="390" y2="355" class="connection" />
+                        <line x1="560" y1="426" x2="490" y2="426" class="connection" />
+                        <line x1="490" y1="481" x2="390" y2="481" class="connection" />
+                        
+                        <!-- Editor ST1 - Right side -->
+                        <a href="pageEditor_ST1.html" target="blank" class="node" tabindex="0" aria-label="Page Editor for Student 1">
+                            <rect x="550" y="280" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="610" y="310" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Editor ST1</text>
+                        </a>
+                        
+                        <!-- Editor ST2 - Left side -->
+                        <a href="pageEditor_ST2.html" target="blank" class="node" tabindex="0" aria-label="Page Editor for Student 2">
+                            <rect x="250" y="335" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="320" y="365" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Editor ST2</text>
+                        </a>
+                        
+                        <!-- Editor ST3 - Right side -->
+                        <a href="pageEditor_ST3.html" target="blank" class="node" tabindex="0" aria-label="Page Editor for Student 3">
+                            <rect x="550" y="405" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="610" y="444" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Editor ST3</text>
+                        </a>
+                        
+                        <!-- Editor ST4 - Left side -->
+                        <a href="pageEditor_ST4.html" target="blank" class="node" tabindex="0" aria-label="Page Editor for Student 4">
+                            <rect x="250" y="460" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="320" y="490" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Editor ST4</text>
+                        </a>
+                        
+                        <!-- Team children (Validation blocks) - Adjusted to match Sitemap layout -->
+                        <line x1="1090" y1="215" x2="1090" y2="490" class="connection" />
+                        <line x1="1090" y1="253" x2="1185" y2="253" class="connection" />
+                        <line x1="890" y1="330" x2="1090" y2="330" class="connection" />
+                        <line x1="1089" y1="400" x2="1180" y2="400" class="connection" />
+                        <line x1="890" y1="440" x2="1090" y2="440" class="connection" />
+                        
+                        <!-- Validation ST1 -->
+                        <a href="validation_ST1.html" class="node" tabindex="0" aria-label="Validation page for Student 1">
+                            <rect x="1180" y="233" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="1250" y="262" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Validation ST1</text>
+                        </a>
+                        
+                        <!-- Validation ST2 - Moved to avoid overlap -->
+                        <a href="validation_ST2.html" class="node" tabindex="0" aria-label="Validation page for Student 2">
+                            <rect x="850" y="300" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="923" y="333" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Validation ST2</text>
+                        </a>
+                        
+                        <!-- Validation ST3 -->
+                        <a href="validation_ST3.html" class="node" tabindex="0" aria-label="Validation page for Student 2">
+                            <rect x="1180" y="380" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="1250" y="415" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Validation ST3</text>
+                        </a>
+                        
+                        <!-- Validation ST4 -->
+                        <a href="validation_ST4.html" class="node" tabindex="0" aria-label="Validation page for Student 4">
+                            <rect x="850" y="410" width="155" height="60" rx="3" fill="#d4ffaa" stroke="#000000" stroke-width="2" />
+                            <text x="920" y="445" text-anchor="middle" fill="#000000" font-size="22" font-family="serif">Validation ST4</text>
+                        </a>
+                    </svg>
+                </div>
+                
+                
+            </div>
+        </div>
+    </main>
+
+     <!--footer-->
+     <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class="footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:info@goodhealth.org">info@goodhealth.org</a></p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+   <!-- <script>
+        // Add keyboard navigation support
+        document.addEventListener('DOMContentLoaded', function() {
+            const nodes = document.querySelectorAll('.node');
+            
+            // Make SVG elements focusable and interactive with keyboard
+            nodes.forEach(node => {
+                node.setAttribute('tabindex', '0');
+                
+                node.addEventListener('keydown', function(e) {
+                    // Enter or Space key triggers click
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        node.click();
+                    }
+                });
+            });
+        });
+    </script> -->
+</body>
+</html>

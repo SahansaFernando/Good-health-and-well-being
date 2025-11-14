@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="refresh" content="4; url=home.html"> <!--Uses to automatically redirect to 'home.html'  after 4 seconds.-->
+        <title>Good Health and Well-being</title>
+        <style>
+            /*Styling for the body to center content and apply background*/
+            body{
+                margin: 0;
+                padding: 0;
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-image: url('Images/Well-being.png');
+                background-size: cover;
+                background-position: center;
+                color: white;
+                text-align: center;
+            }
+            
+            /*Styling for main splash screen*/
+            .splash-content{
+                background-color: rgba(0, 0, 0, 0.559);
+                padding: 20px;
+                border-radius: 10px;
+                max-width: 500px;
+                height: 600px;
+                position: relative;
+            }
+            h1,h3{
+                font-size: 2.5rem;
+                margin-bottom: 1rem;
+            }
+            p{
+                font-size: 1.5rem;
+                margin-bottom: 1.5rem;
+            }
+            ul{
+                list-style-type: none;
+                padding: 0%;
+                margin-top: 1.5rem;
+                font-size: 1rem;
+            }
+            /*Buuton Styling*/
+            .button{
+                display: inline-block;
+                padding: 10px 20px;
+                background-color: rgb(12, 164, 12);
+                color: black;
+                text-decoration: none;
+                font-weight: bold;
+                border-radius: 5px;
+                margin-top: 10px;
+            }
+            /*loader content styling*/
+            .loader-content{
+                margin-top: 20px;
+                text-align: center;
+            }
+            /*Heart-shaped loader animation*/
+            .loader-heart {
+                display: inline-block;
+                position: relative;
+                width: 30px;
+                height: 30px;
+                background-color: rgb(12, 164, 12);
+                transform: rotate(45deg);
+                animation: heartbeat 1.5s ease infinite;
+            }
+            /*the rounded lobes of the heart*/
+            .loader-heart:before, 
+            .loader-heart:after{
+                content: "";
+                position: absolute;
+                width: 30px;
+                height: 30px;
+                background-color: rgb(12, 164, 12);
+                border-radius: 50%;
+            }
+            /*positioning the left and right part of the heart*/
+            .loader-heart:before{
+                top: -15px;
+                left: 0;
+            }
+            .loader-heart:after{
+                top: 0;
+                left: -15px;
+            }
+            /*Heartbeat animation keyframes*/
+            @keyframes heartbeat{
+                0% {transform: rotate(45deg)scale(1);}
+                14% {transform: rotate(45deg)scale(1.3);}
+                28% {transform: rotate(45deg)scale(1);}
+                42% {transform: rotate(45deg)scale(1.3);}
+                70% {transform: rotate(45deg)scale(1);}
+                100% {transform: rotate(45deg)scale(1);}
+            }
+        </style>
+    </head>
+<body>
+    <!--Main content section with mission statement-->
+    <div class="splash-content">
+    <h1>Our Mission</h1>
+    <p>We are dedicated to promoting good health and well-being for all the people worldwide. Our mission is to create sustainable solutions that ensures every person has access to mental health, physical health, Nutrition and Community Health.We believe that health is a basic human right and the foundation for a prosperous society.</p>
+    
+    <!--List of group members-->
+    <h3>Group Members:</h3>
+    <ul>
+        <li>Senesa Jayasundara</li>
+        <li>Alisha Silva</li>
+        <li>Thimansa Weragodage</li>
+        <li>Sahansa Fernando</li>
+    </ul>
+
+    <!--Button linking to the home page-->
+    <a href="home.html" class="button">Home</a><!--Button linking to home page--></div>
+    
+    <!--Animated heart-shaped loader-->
+    <div class="loader-content">
+        <div class="loader-heart"></div>
+    </div>    
+</body>
+</html>

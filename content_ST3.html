@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition - Good Health and Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .nutrition-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin: 1.5rem;
+        }
+        .nutrition-card{
+            background-color: rgb(143, 222, 195);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .nutrition-card:hover{
+            transform: translateY(-5px);
+        }
+        .nutrition-card ul{
+            list-style-type: none;
+        }
+        .icon{
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .tips{
+            background-color: rgb(184, 234, 207);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .tips h3{
+            color:thistle;
+            margin-bottom: 1rem;
+        }
+        .tips li{
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .navigation ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            background: #f5f5f5;
+            padding: 0.5rem;
+            margin: 0;
+
+        }
+        nav ul li {
+            margin: 0 1rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 1.5rem;
+        }
+        
+        .box {
+            background: #e9ecef;
+            padding: 1rem;
+            border-left: 5px solid #218838;
+            margin: 1rem 0;
+            border-radius: 5px;
+        }
+        .content-img{
+            height: 85%;
+            width: 85%;
+            align-items: center;
+            padding: 1rem;
+        }
+        .info{
+            padding: 1rem;
+        } 
+        .tips ul{
+            list-style: circle;
+        } 
+        section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            background-color: #fafafa; 
+        }
+        .navigation ul li a:hover {
+            color: white; 
+            background-color: #218838; 
+            border-radius: 5px; 
+            padding: 0.5rem 1rem; 
+        }
+        
+        
+        
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <header id="top">
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "health-logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                     Well-being</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href=" profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        </ul>
+                        </nav>
+                        </div>
+    </header>
+
+    <div class="wrapper">
+        <h1>Nutritions</h1>
+        <p>For general health and wellbeing, a healthy diet is essential. Essential nutrients, immunity, and a healthy lifestyle are all supported by a balanced diet.</p>
+
+        <!--body navigation-->
+        <div class="container">
+            <section>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#nutrients">Essential Nutrients</a></li>
+                    <li><a href="#balanced-diet">Balanced Diet</a></li>
+                    <li><a href="#healthy-eating">Healthy Eating</a></li>
+                    <li><a href="#prevention">Disease Prevention</a></li>
+                </ul>
+            </nav>
+            </section>
+
+            <!--intro-->
+            <section id="introduction" class="content-section">
+                <h2>Introduction to Nutrition</h2>
+                <p>Nutrition is the foundation of good health and well-being. It involves consuming a balanced diet that provides essential nutrients, including carbohydrates, proteins, fats, vitamins, and minerals. Proper nutrition supports bodily functions, strengthens immunity, and reduces the risk of chronic diseases.</p>
+                <img src="intro.jpg" alt="healthy food" class="content-img">
+            </section>
+
+            <!--layout as cards-->
+            <section id="nutrients" class="content-section">
+                <h2>Essential Nutrients and Their Importance</h2>
+                <p>Nutrients are vital for our bodies to function properly, providing energy, regulating processes, and enabling growth and repair, ultimately supporting overall health and well-being. 
+                    Six essential nutrints are included in a well-balanced diet:</p>
+                <div class="nutrition-grid">
+                    <div class="nutrition-card">
+                        <div class="icon">🌾</div>
+                        <h3>Carbohydrates</h3>
+                        <p>Provide energy for daily tasks and budily functions</p>
+                        <ul>
+                            <li>Whole Grains</li>
+                            <li>Potatoes</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <div class="icon">🍗</div>
+                        <h3>Proteins</h3>
+                        <p>Support muscle growth and tissue repair</p>
+                        <ul>
+                            <li>Lean Meats</li>
+                            <li>Eggs</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <div class="icon">🥜</div>
+                        <h3>Fats</h3>
+                        <p>Aid in brain function and hormone production</p>
+                        <ul>
+                            <li>Healthy Oils</li>
+                            <li>Nuts and Seeds</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <div class="icon">🥦</div>
+                        <h3>Vitamins</h3>
+                        <p>Essential for immune function and overall well-being</p>
+                        <ul>
+                            <li>Vitamin A: Carrot</li>
+                            <li>Vitamin C: Oranges</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <div class="icon">🧂</div>
+                        <h3>Minerals</h3>
+                        <p>Support bone health and metabolic processes</p>
+                        <ul>
+                            <li>Calcium: Milk</li>
+                            <li>Iron: Spinach</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card">
+                        <div class="icon">💧</div>
+                        <h3>Water</h3>
+                        <p>Vital for hydration and regulating body temperature</p>
+                        <ul>
+                            <li>Watermelon</li>
+                            <li>Cucumber</li>
+                        </ul>
+                    </div>
+
+                </div>   
+            </section>
+
+            <section id="balanced-diet" class="content-section">
+                <h2>Benefits of a Balanced Diet</h2>
+                <p>A balanced diet provides all the required nutrients that are essential to our body to function properly. 
+                    Eating a balanced diet offers various benefits: 
+                </p>
+                <ul>
+                    <li>Helps to maintain a healthy weight</li>
+                    <li>Strengthens the immune system</li>
+                    <li>Reduces the risk of heart diseases, diabetes, and obesity</li>
+                    <li>Improves brain functions and mental health</li>
+                    <li>For strong bones and teeth</li>
+                </ul>
+                <div class="box">
+                    <h3>Did you know?</h3>
+                    <p>While good nutrition is essential for health, it's just one part of a healthy lifestyle. Regular physical activity, adequate sleep, stress management, and avoiding harmful habits like smoking are also crucial for overall well-being.</p>
+                </div>
+            </section>
+
+            <section id="healthy-eating" class="content-section">
+                <h2>Building a Healthy Eathing Routine</h2>
+                <p>Meal planning help to ensure that you are getting a balanced diet. 
+                    Here are few tips for a healthy eating routine:</p>
+                    <div class="tips">
+                        <ul>
+                            <li>Eat a variety of nutrient-rich foods from all food groups.</li>
+                            <li>Prioritize whole, unprocessed foods over highly processed ones.</li>
+                            <li>Maintain regular meal times to support digestion and metabolism.</li>
+                            <li>Stay hydrated by drinking enough water throughout the day.</li>
+                            <li>Practice mindful eating by paying attention to portion sizes.</li>
+                            <li>Limit excessive sugar, salt, and unhealthy fats in your diet.</li>
+                            <li>Incorporate healthy snacks like fruits, nuts, and yogurt.</li>
+                            <li>Balance meals with the right proportions of proteins, carbs, and fats.</li>
+                        </ul>
+                    </div>
+                    <img src="cooking.jpg" alt="cooking a healthy meal" class="content-img">
+            </section>
+
+            <section id="prevention" class="content-section">
+                <h2>Role of Nutrition in Disease Prevention</h2>
+                <p>A nutritious diet plays a crucial role in preventing diseases such as:</p>
+                <div class="box">
+                <ul>
+                    <li>Heart Disease: Reduced by consuming healthy fats and fiber-rich foods</li>
+                    <li>Diabetes: Managed by controlling sugar and carbohydrate intake</li>
+                    <li>Obesity: Prevented by balancing calorie intake with physical activity</li>
+                    <li>Osteoporosis: Improved by consuming calcium and vitamin D-rich foods</li>
+                </ul>
+                </div>
+                <img src="nodisease.jpg" alt="preventing diseases" class="content-img">
+
+            </section>
+            <a href="#" class="go-to-top">↑</a>
+
+
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class = "footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class ="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info.goodhealth@gmail.com</p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class ="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

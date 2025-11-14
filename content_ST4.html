@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Health - Good Health and Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+ /* Grid layout for displaying community health cards */
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+ /* Styling for individual community health cards */
+.community-card {
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s;
+}
+/* Hover effect for community health cards */
+.community-card:hover {
+    transform: translateY(-5px);
+}
+ /* Icon styling for community health sections */
+.community-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+  /* Image styling for community health cards */ 
+.community-card img {
+    width: 100%; 
+    max-width: 150px; 
+    height: 120px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+    display: block;
+    margin: 0 auto; 
+}
+/* Section for steps to take action in community health */
+.action-steps {
+    background-color: #e6f7e6;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.action-steps h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.action-steps ol {
+    padding-left: 1.5rem;
+}
+
+.action-steps li {
+    margin-bottom: 0.5rem;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Good Health and Well-being Logo">
+                <div class="logo-text">Good Health & Well-being</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html"class="active">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Table</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="wrapper">
+            <h1>Community Health</h1>
+            <p>Community health focuses on the well-being of entire populations, addressing health issues and promoting wellness at a broader level. This page explores the importance of community health initiatives and how individuals can contribute to a healthier society.</p>
+
+            <div class="content-container">
+                <nav class="content-nav" aria-label="Page Navigation">
+                    <ul>
+                        <li><a href="#introduction">Introduction</a></li>
+                        <li><a href="#importance">Importance</a></li>
+                        <li><a href="#key-areas">Key Areas</a></li>
+                        <li><a href="#initiatives">Community Initiatives</a></li>
+                        <li><a href="#challenges">Challenges</a></li>
+                        <li><a href="#get-involved">Get Involved</a></li>
+                    </ul>
+                </nav>
+
+                <section id="introduction" class="content-section">
+                    <h2>Introduction to Community Health</h2>
+                    <p>Community health encompasses the collective well-being of a group of individuals within a defined area. It involves addressing health issues, promoting wellness, and improving the quality of life for all members of a community.</p>
+                    <img src="images/community.png" alt="Diverse group of people representing a community" class="content-image">
+                </section>
+
+                <section id="importance" class="content-section">
+                    <h2>The Importance of Community Health</h2>
+                    <p>Focusing on community health is crucial because:</p>
+                    <ul>
+                        <li>It addresses health disparities and promotes equity</li>
+                        <li>It can prevent the spread of diseases and improve overall public health</li>
+                        <li>It fosters social connections and support systems</li>
+                        <li>It can lead to more efficient use of healthcare resources</li>
+                        <li>It empowers communities to take control of their health and well-being</li>
+                    </ul>
+                    <div class="info-box">
+                        <h3>Did You Know?</h3>
+                        <p>Community health initiatives can have a significant impact on reducing healthcare costs and improving health outcomes for entire populations.</p>
+                    </div>
+                </section>
+
+                <section id="key-areas" class="content-section">
+                    <h2>Key Areas of Community Health</h2>
+                    <p>Community health encompasses various aspects of public well-being. Some key areas include:</p>
+                    <div class="community-grid">
+                        <div class="community-card">
+                            <div><img src="images/healthaccess.jpeg" alt="Equalent access to health"></div>
+                            <h3>Access to Healthcare</h3>
+                            <p>Ensuring all community members have access to quality healthcare services</p>
+                        </div>
+                        <div class="community-card">
+                            <div><img src="images/food.jpeg" alt="Balanced meal"></div>
+                            <h3>Nutrition and Food Security</h3>
+                            <p>Promoting healthy eating habits and ensuring access to nutritious food</p>
+                        </div>
+                        <div class="community-card">
+                            <div><img src="images/physical.jpeg" alt="physical activities"></div>
+                            <h3>Physical Activity</h3>
+                            <p>Encouraging regular exercise and providing safe spaces for physical activities</p>
+                        </div>
+                        <div class="community-card">
+                            <div><img src="images/mental.jpeg" alt="Mental realaxation"></div>
+                            <h3>Mental Health</h3>
+                            <p>Addressing mental health issues and providing support services</p>
+                        </div>
+                        <div class="community-card">
+                            <div><img src="images/ENV.jpg" alt="clean enviroment"></div>
+                            <h3>Environmental Health</h3>
+                            <p>Ensuring clean air, water, and safe living conditions</p>
+                        </div>
+                        <div class="community-card">
+                            <div><img src="images/education.jpg" alt="Education about health"></div>
+                            <h3>Health Education</h3>
+                            <p>Providing information and resources to promote healthy lifestyles</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="initiatives" class="content-section">
+                    <h2>Community Health Initiatives</h2>
+                    <p>There are many types of community health initiatives that can make a significant impact:</p>
+                    <ul>
+                        <li>Health Screenings and Vaccination Programs</li>
+                        <li>Community Gardens and Farmers Markets</li>
+                        <li>Walking and Biking Trails</li>
+                        <li>Mental Health Support Groups</li>
+                        <li>Health Education Workshops</li>
+                        <li>Clean-up and Environmental Improvement Projects</li>
+                        <li>School-based Health Programs</li>
+                        <li>Senior Wellness Programs</li>
+                    </ul>
+                    <img src="images/camp.jpeg" alt="Community members participating in a health fair" class="content-image">
+                </section>
+
+                <section id="challenges" class="content-section">
+                    <h2>Challenges in Community Health</h2>
+                    <p>While community health initiatives can have significant benefits, there are also challenges to overcome:</p>
+                    <ul>
+                        <li>Limited resources and funding</li>
+                        <li>Health disparities and social inequalities</li>
+                        <li>Lack of awareness or engagement from community members</li>
+                        <li>Cultural and language barriers</li>
+                        <li>Coordination among various stakeholders and organizations</li>
+                        <li>Measuring and demonstrating long-term impact</li>
+                    </ul>
+                    <div class="info-box">
+                        <h3>Overcoming Challenges</h3>
+                        <p>Successful community health programs often involve collaboration between government agencies, healthcare providers, community organizations, and local residents to address these challenges effectively.</p>
+                    </div>
+                </section>
+
+                <section id="get-involved" class="content-section">
+                    <h2>Get Involved in Community Health</h2>
+                    <p>Everyone can play a role in improving community health. Here are some ways to get involved:</p>
+                    <div class="action-steps">
+                        <h3>Steps to Take Action</h3>
+                        <ol>
+                            <li>Educate yourself about local health issues and initiatives</li>
+                            <li>Volunteer with community health organizations</li>
+                            <li>Participate in health fairs and screening events</li>
+                            <li>Advocate for health-promoting policies in your community</li>
+                            <li>Start or join a community garden</li>
+                            <li>Organize group fitness activities in your neighborhood</li>
+                            <li>Share health information and resources with friends and family</li>
+                            <li>Support local farmers and healthy food initiatives</li>
+                            <li>Participate in community clean-up events</li>
+                            <li>Attend local government meetings to voice health concerns</li>
+                        </ol>
+                    </div>
+                    <p>Remember, small actions can lead to significant improvements in community health when many people work together towards common goals.</p>
+                </section>
+            </div>
+
+            <a href="#" class="go-to-top" aria-label="Go to top of page">↑</a>
+        </div>
+    </main>
+
+      <!--footer-->
+      <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class="footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:info@goodhealth.org">info@goodhealth.org</a></p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+</body>
+</html>
+

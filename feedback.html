@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Health & Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    
+        .rating {
+            direction: rtl; 
+            display: inline-flex;
+        }
+        .rating input {
+            display: none;
+        }
+        .rating label {
+            font-size: 30px;
+            color: rgb(107, 101, 101);
+            cursor: pointer;
+        }
+        .rating input:checked ~ label {
+            color: gold;
+        }
+        .rating input:hover ~ label,
+        .rating label:hover {
+            color: gold;
+        }
+        .feedback{
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: rgb(199, 226, 199);           
+        }
+        .grp{
+            margin-bottom: 1.5rem;
+        } 
+        fieldset{
+            border: 1px solid #228f4e;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        legend{
+            padding: 0 10px;
+            font-weight: 600;
+            color: green;
+        }
+        .row{
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .column{
+            flex: 1;
+        }
+        .radio-grp, .checkbox-grp{
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .checkbox-items, .radio-items{
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        reset-btn{
+            background-color: #718485;
+        }
+
+        .reset-btn:hover{
+            background-color: #7f8c8d;
+        }
+        .required{
+            color: red;
+        }
+        
+
+        
+        
+
+    </style>
+    
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "health-logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                     Well-being</div>
+                </div>
+                <!--Navigation menu-->
+                <nav>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href=" profile.html">Profile</a></li>
+                        <li><a href="feedback.html" class="active">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        </ul>
+                        </nav>
+                        </div>
+    </header>
+    
+    <div class="wrapper">
+        <h1>Feedback Form</h1>
+    <p>Your feedback help us to create a better experience for you. Please take a moment to share your ideas, suggestions or any issues you've encountered. Thank you for sparing time to help us grow!!</p>
+    <form class="feedback" >
+        <h2>Share your Feedback</h2>
+        <!-- Get the personal details -->
+         <fieldset>
+            <legend>Personal Information</legend>
+            <div class="row">
+                <div class="column">
+                    <label for="fullname">Full name <span class="required">*</span></label>
+                    <input type="text" id="fullname">
+                </div>
+            
+
+                <div class="column">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email">
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="column">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]" maxlength="10"> 
+                </div>    
+
+                <div class="column">
+                    <label for="age">Age<span class="required">*</span></label>
+                    <select id="age" name="age" required>
+                        <option value="">-- Select your age --</option>
+                        <option value="under">Under 18</option>
+                        <option value="18-24">18-24</option>
+                        <option value="25-34">25-34</option>
+                        <option value="35-44">35-44</option>
+                        <option value="45-54">45-54</option>
+                        <option value="over">55+</option>
+                    </select>
+                    </div>
+            </div>
+
+            <div class="row">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="3"></textarea> 
+            </div>
+         </fieldset>
+
+         <!-- feedback details -->
+         <fieldset>
+            <legend>Feedback Details</legend>
+
+
+            <div class="grp">
+                <label>How did you hear about us?</label>
+                <div class="checkbox-grp">
+                    <div class="checkbox-items">
+                        <input type="checkbox" id="option1" name="option" value="social">
+                        <label for="option1">Social Media</label>
+                        <input type="checkbox" id="option2" name="option" value="friend">
+                        <label for="option2">Family/Friend</label> 
+                        <input type="checkbox" id="option3" name="option" value="search">
+                        <label for="option3">Search Engine</label>
+                        <input type="checkbox" id="option4" name="option" value="other">
+                        <label for="option4">Other</label>
+                    </div>
+                </div>
+            </div>
+            
+
+            <div class="grp">
+                <label for="topic">Program Type<span class="required">*</span> </label>
+                <select id="topic" name="topic">
+                    <option value="default">-- Select a program --</option>
+                    <option value="mental">Mental Health Awareness</option>
+                    <option value="physical">Physical Fitness</option>
+                    <option value="community">Community Health Awareness</option>
+                    <option value="nutritions">Nutritions</option>
+                </select>
+            </div>
+
+            <div class="grp">
+                <label>What aspects of the program were most valuable?</label>
+                <select multiple id="valuable" name="valuable">
+                    <option value="content">Program Content</option>
+                    <option value="resources">Resources Provided</option>
+                    <option value="follow-up">Follow-up Care</option>
+                    <option value="support">Support provided</option>
+                </select>
+            </div>
+
+            <div class="grp">
+                <label for="feedback-type">Feedback Type<span class="required">*</span> </label>
+                <select id="feedback-type" name="feedback-type">
+                    <option value="default">-- Select an option --</option>
+                    <option value="suggestion">Suggestion</option>
+                    <option value="complaint">Complaint</option> 
+                    <option value="complement">Complement</option>
+                    <option value="question">Questions</option>
+                </select>  
+            </div>
+
+            <div class="grp">
+                <label for="feedback">Your feedback<span class=required>*</span></label>
+                <textarea id="feedback" name="feedback" rows="5" maxlength="500" required></textarea>
+                <div class="count">
+                    <div class="counter"><span id=counter>0</span>/500 characters</div>
+                </div>
+            </div>
+
+            <div class="grp">
+                <label for="attatchment">Upload Relevant Documents or Images</label>
+                <input type="file" id="attatchment" name="attatchment">
+            </div>
+
+            <div class="grp">
+                <label for="schedule">Time scheduling for submitting</label>
+                <input type="datetime-local" id="schedule" name="schedule"> 
+            </div>
+
+            <div class="grp">
+                <label>Was the website easy to navigate?</label>
+                <div class="radio-grp">
+                    <div class="radio-items">
+                        <input type="radio" id="using1" name="using" value="yes">
+                        <label for="using1">Yes</label>
+                        <input type="radio" id="using2" name="using" value="no">
+                        <label for="using2">No</label> 
+                    </div>
+                </div>
+            </div>
+
+            <div class="grp">
+                <label for="update">Would you like for future updates?<span class="required"></span></label>
+                <div class="select-grp">
+                    <select id="update" name="update" required>
+                        <option value="">-- Select --</option>
+                        <option value="email">Yes- via Email</option>
+                        <option value="whatsapp">Yes- via Whatsapp</option>
+                        <option value="no">No updates needed</option>
+                    </select>
+                </div>
+            </div>
+
+           <!--rating-->
+            <div class="grp">
+                <label>How would you rate our service?</label>
+                <div class="rating">
+                    <input type="radio" name="rate" id="star5" value="5">
+                    <label for="star5">&#9733;</label>
+                    <input type="radio" name="rate" id="star4" value="4">
+                    <label for="star4">&#9733;</label>
+                    <input type="radio" name="rate" id="star3" value="3">
+                    <label for="star3">&#9733;</label>
+                    <input type="radio" name="rate" id="star2" value="2">
+                    <label for="star2">&#9733;</label>
+                    <input type="radio" name="rate" id="star1" value="1">
+                    <label for="star1">&#9733;</label>
+                </div>
+                    
+            </div>
+        </fieldset>
+
+        <!--buttons-->
+        <div class="submiting">
+            <button type="submit" class="btn">Submit Feedback</button>
+            <button type="reset" class="btn reset-btn">Reset Form</button>
+        </div>
+      
+        
+    </form>
+    </div>
+    <footer>
+        <div class="wrapper footer-content">
+            <h3>About Us</h3>
+            <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+            <div class = "footer-section">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="table.html">Programs</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                    <li><a href="sitemap.html">Sitemap</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class ="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info.goodhealth@gmail.com</p>
+                <p>Phone: +94 723225774 </p>
+            </div>
+            <div class="footer-section">
+                <h3>Page editors</h3>
+                <ul>
+                    <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                    <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                    <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                    <li><a href="pageEditor_ST4.html">Student 4</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class ="wrapper footer-bottom">
+            <p>&copy; 2025 Group 9 Subgroup 7</p>
+            <p>Web Design & Development Coursework</p>
+        </div>
+    </footer>
+
+</body>
+</html>

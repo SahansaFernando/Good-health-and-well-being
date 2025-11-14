@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team - Good Health and Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .team-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .team{
+            padding: 2rem 0;
+        }
+
+        .member{
+            position: relative;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            overflow: hidden;
+        }
+
+        .member:hover{
+            transform: translateY(-10px);
+        }
+
+        .thum{
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .thumb img{
+            width: 250px;
+            height: 350px;
+            object-fit: cover;
+            transition: opacity 0.3s ease;
+            
+
+        }
+
+        .member:hover .thumb img{
+            opacity: 0.7;
+        }
+
+        .details{
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            color:white;
+            padding: 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .member:hover .details{
+            transform: translateY(0);
+        }
+
+        .member-name{
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .role{
+            font-size: 0.9rem;
+            color: whitesmoke;
+            margin-bottom: 0.5rem;
+        }
+
+        .tasks{
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .tasks ul{
+            list-style-type: disc;
+            padding-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .tasks li{
+            margin-bottom: 0.3rem;
+        }
+
+        
+        
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrapper header-content">
+            <div class = "logo">
+                <img src = "health-logo.jpg" alt="Good Health and Well-being Logo">
+                <div class = "logo-text">Good Health and
+                     Well-being</div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="volunteer.html">Volunteer</a></li>
+                        <li><a href="table.html">Table</a></li>
+                        <li><a href=" profile.html">Profile</a></li>
+                        <li><a href="feedback.html">Feedback</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                        <li><a href="team.html" class="active">Team</a></li>
+                        </ul>
+                        </nav>
+                        </div>
+    </header>
+    
+    <div class="wrapper">
+        <h1>Meet Our Team</h1>
+        <p>Our team consist of skilled experts dedicated to deliver top-quality results. 
+            We work together to achieve our goals and make a positive impact on individuals as well as the community.
+            Each member holds unique skills and experience to help promoting health & well-being in our community. </p>
+
+        <!--layout as a grid-->
+        <div class="team">
+            <div class="team-grid">
+                <div class="member" tabindex="0">
+                    <div class="thumb">
+                        <img src="student1.jpeg" alt="student1">
+                    </div>
+                    <div class="details">
+                        <div class="member-name">Senesa Jayasundara</div>
+                        <div class="role">Student 1</div>
+                        <div class="tasks">
+                            <p>Contributed to:</p>
+                            <ul>
+                                <li>Splash Screen</li>
+                                <li>Volunteer Page</li>
+                                <li>Mental Health Content</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member" tabindex="0">
+                    <div class="thumb">
+                        <img src="student2.jpeg" alt="student2">
+                    </div>
+                    <div class="details">
+                        <div class="member-name">Alisha Silva</div>
+                        <div class="role">Student 2</div>
+                        <div class="tasks">
+                            <p>Contributed to:</p>
+                            <ul>
+                                <li>Website Template & Navigation</li>
+                                <li>Home Page</li>
+                                <li>Programs Table</li>
+                                <li>Physical Health Content</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member" tabindex="0">
+                    <div class="thumb">
+                        <img src="student3.jpg" alt="student3">
+                    </div>
+                    <div class="details">
+                        <div class="member-name">Thimansa Weragodage</div>
+                        <div class="role">Student 3</div>
+                        <div class="tasks">
+                            <p>Contributed to:</p>
+                            <ul>
+                                <li>Feedback Form</li>
+                                <li>Team Page</li>
+                                <li>Nutrition Content</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member" tabindex="0">
+                    <div class="thumb">
+                        <img src="student4.jpg" alt="student4">
+                    </div>
+                    <div class="details">
+                        <div class="member-name">Sahansa Fernando</div>
+                        <div class="role">Student 4</div>
+                        <div class="tasks">
+                            <p>Contributed to:</p>
+                            <ul>
+                                <li>User Profile Page</li>
+                                <li>Sitemap</li>
+                                <li>Community Health Content</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        
+
+                      
+    </div>
+    <!--footer-->
+<footer>
+    <div class="wrapper footer-content">
+        <h3>About Us</h3>
+        <p>We are dedicated to promoting good health and well-being for all through education, resources, and community engagement.</p>
+        <div class = "footer-section">
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="table.html">Programs</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="team.html">Team</a></li>
+            </ul>
+        </div>
+        <div class ="footer-section">
+            <h3>Contact</h3>
+            <p>Email: info.goodhealth@gmail.com</p>
+            <p>Phone: +94 723225774 </p>
+        </div>
+        <div class="footer-section">
+            <h3>Page editors</h3>
+            <ul>
+                <li><a href="pageEditor_ST1.html">Student 1</a></li>
+                <li><a href="pageEditor_ST2.html">Student 2</a></li>
+                <li><a href="pageEditor_ST3.html">Student 3</a></li>
+                <li><a href="pageEditor_ST4.html">Student 4</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class ="wrapper footer-bottom">
+        <p>&copy; 2025 Group 9 Subgroup 7</p>
+        <p>Web Design & Development Coursework</p>
+    </div>
+</footer>
+    
+</body>
+</html>
